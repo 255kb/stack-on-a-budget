@@ -4,6 +4,7 @@
 
 - [Checkbot](#checkbot)
 - [CiteReady](#citeready)
+- [Growth Radar](#growth-radar)
 - [RatedWithAI](#ratedwithai)
 - [SearchVitals](#searchvitals)
 - [Vaneform](#vaneform)
@@ -27,6 +28,16 @@
 - *Pros*: Instant 2-second live audit with dual-site side-by-side comparison (PK), browser-side `robots.txt` and Schema.org `@graph` builders, and a zero-dependency GitHub Action for CI checks.
 - *Limitations*: Audits technical on-site AI crawlability, `/llms.txt`, and structured entity markup on demand (does not perform daily LLM prompt-polling subscriptions). Copy-paste 5-platform fix packs, 50-URL batch CSV scanning, and printable A4 PDF reports require a one-time paid unlock.
 - *Exceeding the free tier*: Single-URL audits and interactive builders remain free; unlocking platform fix packs and 50-URL batch CSV is a one-time fee (no recurring subscription).
+- *Credit card required*: No
+
+## Growth Radar
+
+[Pricing page](https://growthradar.app/pricing)
+
+- *Free tier*: Audit any public URL for SEO, AI search visibility, speed and structured data, with a fix for every failing check. Coding agents can run the same audit through a remote MCP endpoint (`https://growthradar.app/api/mcp/free`). No account required.
+- *Pros*: Every failing check comes with the steps to fix it, which you can copy straight into a coding agent.
+- *Limitations*: Free use is rate-limited per address and per site, and an audit less than a day old is returned as it is. Ongoing tracking of your sites is a paid plan.
+- *Exceeding the free tier*: The audit reports that the limit is reached and when to try again.
 - *Credit card required*: No
 
 ## RatedWithAI
