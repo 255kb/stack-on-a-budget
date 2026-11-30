@@ -5,6 +5,7 @@
 - [Checkbot](#checkbot)
 - [CiteReady](#citeready)
 - [RatedWithAI](#ratedwithai)
+- [SearchVitals](#searchvitals)
 - [Vaneform](#vaneform)
 - [VibeShield](#vibeshield)
 - [WebsiteReady](#websiteready)
@@ -35,6 +36,15 @@
 * *Free tier*: Free website accessibility scan with WCAG 2.2 compliance scoring, issue detection, and remediation guidance. No account required.
 * *Pros*: AI-powered accessibility checker that scans web pages for WCAG 2.1/2.2 violations across all levels (A, AA, AAA). Provides plain-language explanations and fix suggestions. Covers color contrast, alt text, heading structure, ARIA attributes, and more.
 * *Limitations*: Free tier limited to single-page scans. Bulk scanning and monitoring require a paid plan.
+
+## SearchVitals
+
+[Pricing page](https://searchvitals.com/#pricing)
+
+* *Free tier*: Free diagnostics for Core Web Vitals (INP, LCP, CLS), robots.txt AI crawler access validator, llms.txt generator, and 5 continuous HTTP uptime monitoring checks (10-minute frequency). No account or credit card required for online diagnostic tools.
+* *Pros*: Real-time field/lab performance diagnostics, simulated crawlers for AI bots (GPTBot, ClaudeBot, Perplexity), and instant actionable fix guidance.
+* *Limitations*: Free uptime monitoring checks are limited to 5 endpoints at 10-minute intervals. 1-minute check frequencies and advanced alert channels require a paid subscription.
+* *Credit card required*: No
 
 ## Vaneform
 
