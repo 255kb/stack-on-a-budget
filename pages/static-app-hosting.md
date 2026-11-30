@@ -10,6 +10,7 @@
   - [Convika](#convika)
   - [deed.page](#deedpage)
   - [Firebase hosting](#firebase-hosting)
+  - [flypod](#flypod)
   - [GitHub Pages](#github-pages)
   - [GitLab Pages](#gitlab-pages)
   - [Netlify](#netlify)
@@ -83,6 +84,16 @@
 
 * *Free tier*: 1GB storage, 10GB/month transfer, Custom domain and HTTPS
 * *Pros*: Includes CDN, Automatic HTTPS, Deployment versioning, URL rewriting (useful for HTML5 history API), Possible to define headers, Free web.app domain
+
+## flypod
+
+[Pricing page](https://flypod.dev/pricing) / [Docs](https://docs.flypod.dev)
+
+* *Free tier*: 300 deploys a month, 250 MB of storage, no limit on the number of sites, 5,000 requests a day per site, last 5 versions per site kept for 7 days, automatic HTTPS on `<site-id>.flypod.page`
+* *Pros*: `npx flypod ./dist` publishes a folder or a single HTML file with no account or config, and a small site is live in about a second; deploying again updates the same URL, with rollback; Markdown files are rendered into pages; `--json` output, an HTTP API and a remote MCP server for AI coding agents
+* *Limitations*: Static files only (no server-side code, database or build step), 10 MB and 200 files per deploy, a site deployed without an account expires after 14 days, a free account keeps a site for 6 months after its last deploy, custom domains and password protection are paid
+* *Exceeding the free tier*: New deploys are refused with an error (`quota_exceeded`) until the monthly reset and existing sites stay online; a site past its daily request cap shows a notice until midnight UTC; nothing is charged automatically
+* *Credit card required*: No (no account needed to deploy)
 
 ## GitHub Pages
 
