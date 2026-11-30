@@ -283,6 +283,7 @@ The goal is to have enough details about each free tier so developers can choose
 - [**Website audit**](pages/website-audit.md)
     - [Checkbot](pages/website-audit.md#checkbot)
     - [CiteReady](pages/website-audit.md#citeready)
+    - [Growth Radar](pages/website-audit.md#growth-radar)
     - [RatedWithAI](pages/website-audit.md#ratedwithai)
     - [Vaneform](pages/website-audit.md#vaneform)
     - [VibeShield](pages/website-audit.md#vibeshield)
