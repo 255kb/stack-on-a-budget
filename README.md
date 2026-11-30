@@ -285,6 +285,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [Checkbot](pages/website-audit.md#checkbot)
     - [CiteReady](pages/website-audit.md#citeready)
     - [RatedWithAI](pages/website-audit.md#ratedwithai)
+    - [SearchVitals](pages/website-audit.md#searchvitals)
     - [Vaneform](pages/website-audit.md#vaneform)
     - [VibeShield](pages/website-audit.md#vibeshield)
 
