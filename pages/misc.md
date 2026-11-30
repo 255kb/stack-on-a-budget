@@ -16,6 +16,7 @@
 - [Kite](#kite)
 - [Let's Encrypt](#lets-encrypt)
 - [ostr.io](#ostrio)
+- [Plan401kSheet](#plan401ksheet)
 - [QRMint](#qrmint)
 - [Svix](#svix)
 - [Taskade](#taskade)
@@ -149,6 +150,15 @@
 - _Pros_: simple and easy to use, "one click" setup for Monitoring and Domains Protection, Prerendering supports ES6 (ECMAScript 2015)
 - _Limitations_: No limits
 - _Exceeding the free tier_: need to pay, Domain Names Protections continues to work as it's free for all accounts on all plans
+
+## Plan401kSheet
+
+[Plan401kSheet](https://plan401k.hanzilla.co) | [MIT CLI](https://github.com/hanzili/plan401k-adp-acp-top-heavy-cli)
+
+- _Free tier_: Unlimited browser-local calculations and MIT-licensed zero-dependency Node.js CLI with no account, API key, or usage caps
+- _Pros_: Runs US 401(k) ERISA ADP/ACP nondiscrimination tests, HCE leveling refunds, IRS Form 5330 10% excise tax, QNEC vs. Safe Harbor comparisons, IRC §416 Top-Heavy checks, and DOL Form 5500 thresholds completely offline with balanced GL journal entries
+- _Limitations_: Planning and audit-workpaper tool only; does not electronically file IRS/DOL forms or replace a qualified ERISA TPA/actuary
+- _Exceeding the free tier_: Not applicable; both the client-side calculator and the MIT CLI are free with no paid tier required
 
 ## QRMint
 

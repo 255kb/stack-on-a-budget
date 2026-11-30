@@ -189,6 +189,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [ipapi.is](pages/misc.md#ipapiis)
     - [Let's Encrypt](pages/misc.md#lets-encrypt)
     - [ostr.io](pages/misc.md#ostrio)
+    - [Plan401kSheet](pages/misc.md#plan401ksheet)
     - [QRMint](pages/misc.md#qrmint)
     - [Svix](pages/misc.md#svix)
     - [Taskade](pages/misc.md#taskade)
