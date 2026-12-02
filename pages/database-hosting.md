@@ -23,6 +23,7 @@
 - [Railway](#railway)
 - [Redis Cloud](#redis-cloud)
 - [Supabase Postgres](#supabase-postgres)
+- [Ulabase](#ulabase)
 
 <!-- /TOC -->
 
@@ -198,3 +199,13 @@
 * *Pros*: Open source, built in realtime capabilities and auth, 40+ extensions and pgbouncer preinstalled
 * *Limitations*: Paused after 1 week of inactivity
 * *Exceeding the free tier*: There are no overage charges. Team will reach out asking user to upgrade to a higher plan if limits are exceeded.
+
+## Ulabase
+
+[Pricing page](https://ulabase.com/pricing)
+
+* *Free tier*: one MongoDB database with 20 collections and 500 MB, 150 API requests a minute, files up to 2 MB, semantic search on 2,000 chunks, 50 emails a day
+* *Pros*: managed [RESTHeart](https://github.com/SoftInstigate/restheart): REST, GraphQL, WebSocket and MCP APIs on MongoDB, with user sign-up, login and permissions; the API is the same on every plan
+* *Limitations*: a Free service with no requests for 40 days is deactivated, and its data is kept for 30 days
+* *Exceeding the free tier*: requests over the limit get a 429 and the API stays online; with the storage full, writes that add data get a 507 while reads and deletes keep working; usage is never charged
+* *Credit card required*: No

@@ -121,6 +121,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [Railway](pages/database-hosting.md#railway)
     - [Redis Cloud](pages/database-hosting.md#redis-cloud)
     - [Supabase Postgres](pages/database-hosting.md#supabase-postgres)
+    - [Ulabase](pages/database-hosting.md#ulabase)
 - [**Database management**](pages/database-management.md)
     - [KS DB Merge Tools](pages/database-management.md#ks-db-merge-tools)
     - [Redsmin](pages/database-management.md#redsmin)
