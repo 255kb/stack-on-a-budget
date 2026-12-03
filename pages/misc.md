@@ -17,6 +17,7 @@
 - [Kite](#kite)
 - [Let's Encrypt](#lets-encrypt)
 - [ostr.io](#ostrio)
+- [PinnFeed](#pinnfeed)
 - [QRMint](#qrmint)
 - [Svix](#svix)
 - [Taskade](#taskade)
@@ -160,6 +161,16 @@
 - _Pros_: simple and easy to use, "one click" setup for Monitoring and Domains Protection, Prerendering supports ES6 (ECMAScript 2015)
 - _Limitations_: No limits
 - _Exceeding the free tier_: need to pay, Domain Names Protections continues to work as it's free for all accounts on all plans
+
+## PinnFeed
+
+[Pricing page](https://pinnfeed.io/pricing?utm_source=stack-on-a-budget&utm_medium=referral&utm_campaign=directory-202612)
+
+- _Free tier_: Pinnacle sports odds REST API with a 30-second delay, 2 sports of your choice, main markets, 1 request/s and 1,000 requests/day
+- _Pros_: JSON REST with public docs and an OpenAPI 3.1 spec, prematch and live events, the same key works with its hosted MCP server for Claude, Cursor or ChatGPT, useful for odds-based side projects, models and bots
+- _Limitations_: Pinnacle prices only (no other bookmakers), 30-second delay, 2 sports, main markets only, no WebSocket on the free plan (real-time REST and WebSocket are paid)
+- _Exceeding the free tier_: API returns a 429 error until the daily quota resets at 00:00 UTC
+- _Credit card required_: No
 
 ## QRMint
 
