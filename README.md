@@ -186,6 +186,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [FXMacroData](pages/misc.md#fxmacrodata)
     - [Geocodio](pages/misc.md#geocodio)
     - [Indexed](pages/misc.md#indexed)
+    - [IndieAPIs](pages/misc.md#indieapis)
     - [ipapi.is](pages/misc.md#ipapiis)
     - [Let's Encrypt](pages/misc.md#lets-encrypt)
     - [ostr.io](pages/misc.md#ostrio)

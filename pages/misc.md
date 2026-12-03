@@ -12,6 +12,7 @@
 - [FXMacroData](#fxmacrodata)
 - [Geocodio](#geocodio)
 - [Indexed](#indexed)
+- [IndieAPIs](#indieapis)
 - [ipapi.is](#ipapiis)
 - [Kite](#kite)
 - [Let's Encrypt](#lets-encrypt)
@@ -114,6 +115,16 @@
 - _Limitations_: Free keys cannot use bulk enrichment, webhooks or sorted listing. CORS is not enabled, so call it from a server
 - _Exceeding the free tier_: Past 25 searches a day the API returns `429 SEARCH_QUOTA_EXCEEDED` until 00:00 UTC. When the monthly credits run out it returns `402 CREDIT_LIMIT_REACHED` with upgrade links, and paid plans raise both limits
 - _Credit card required_: No
+
+## IndieAPIs
+
+[Pricing page](https://indieapis.com/pricing)
+
+- _Free tier_: A free allowance per API, for example 500 football-data requests per month at 10 requests per minute. Exact allowances vary by endpoint, and some API trials are one-time.
+- _Pros_: A single key for subscribed REST APIs and a browser playground to try requests against their documentation.
+- _Limitations_: Each API has its own usage allowance and rate limit. Higher quotas and some features require a paid plan.
+- _Exceeding the free tier_: The gateway returns HTTP `429` at the usage cap. There are no overage charges.
+- _Credit card required_: No for free plans.
 
 ## ipapi.is
 
