@@ -4,6 +4,8 @@
 
 - [Apify](#apify)
 - [Crawlbase](#crawlbase)
+- [Firecrawl](#firecrawl)
+- [Groundsocial](#groundsocial)
 - [Hermesforge](#hermesforge)
 - [LurkAPI](#lurkapi)
 - [PageShot](#pageshot)
@@ -30,6 +32,15 @@
 * *Free tier*: 1,000 Free API Calls
 * *Pros*: Bypass blocks, captchas and allows to scrape javascript pages with a simple API without managing proxies. Supports all websites.
 * *Limitations*: Rate limited to 20 requests per second, may be increased upon request.
+
+## Firecrawl
+
+[Firecrawl pricing](https://www.firecrawl.dev/pricing?utm_source=stack-on-a-budget&utm_medium=integration)
+
+* *Free tier*: 1,000 credits per month (about 500 searches or 1,000 pages scraped)
+* *Pros*: One API for search, scrape and crawl that returns pages as clean Markdown or structured data, with an MCP server and a CLI. [Firecrawl Alexandria](https://alexandria.firecrawl.dev/) adds data providers for company filings, court records and more, which return structured records with a link to the source.
+* *Limitations*: 2 concurrent requests and low rate limits on the free plan.
+* *Exceeding the free tier*: More credits need a paid plan. Pay-as-you-go top-ups are only available on paid plans.
 
 ## Groundsocial
 
