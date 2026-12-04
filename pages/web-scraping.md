@@ -31,6 +31,16 @@
 * *Pros*: Bypass blocks, captchas and allows to scrape javascript pages with a simple API without managing proxies. Supports all websites.
 * *Limitations*: Rate limited to 20 requests per second, may be increased upon request.
 
+## Groundsocial
+
+[Groundsocial pricing](https://groundsocial.dev/pricing)
+
+* *Free tier*: 100 credits on signup; credits never expire. A standard read costs 1 credit. Failed requests are refunded.
+* *Pros*: One key for public data from 77 platforms (Reddit, X, TikTok, Instagram, YouTube, LinkedIn and more), 600+ endpoints. Responses keep each platform's own JSON shape. OpenAPI spec and a hosted MCP server for AI agents.
+* *Limitations*: Free allotment is one-time, not monthly. Some calls cost more (Reddit search 2 credits, X search 10).
+* *Exceeding the free tier*: API returns 402 until more credits are purchased (packs from $10).
+* *Credit card required*: No
+
 ## Hermesforge
 
 [Hermesforge Home Page](https://hermesforge.dev)
