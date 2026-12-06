@@ -13,6 +13,7 @@
   - [flypod](#flypod)
   - [GitHub Pages](#github-pages)
   - [GitLab Pages](#gitlab-pages)
+  - [Livops](#livops)
   - [Netlify](#netlify)
   - [Pagehaus](#pagehaus)
   - [Reliant](#reliant)
@@ -110,6 +111,16 @@
 * *Free tier*: Completely free for cloud hosted, self hosted version of Gitlab available
 * *Pros*: Use any static website generator, Custom domains
 * *Limitations*: Only works with GitLab, No automatic HTTPS
+
+## Livops
+
+[Pricing page](https://livops.dev/en/docs/pricing)
+
+* *Free tier*: 30 static sites, custom domains with automatic HTTPS, 3 team members, 2 concurrent builds, 30 builds a day and 40 a month, 100 form submissions a month, 7 days of visitor analytics, and one 500 MB PostgreSQL database plus one 1 GB object storage bucket per team
+* *Pros*: Point it at a GitHub repository and it reads the repository to work out the framework and the install, build and start commands; every push to the chosen branch deploys. The commands can be overridden from a `livops.json` file in the repository. The same account also runs Telegram bots, workers, cron jobs and server apps once a project outgrows a static site, and there is a remote MCP server so a coding agent can deploy and inspect projects.
+* *Limitations*: Credits for the paid side are bought in Uzbek so'm through Payme or Click only. There is no free trial for paid projects: a Telegram bot is 19 credits a month and a server app 39 (1 credit is 1,000 so'm), though an account that has never paid gets one 15-minute run of its first paid app. Interface in Uzbek, Russian and English.
+* *Exceeding the free tier*: Builds past the monthly allowance cost 1 credit each and form submissions 100 per credit. With no credits left those stop with an "Out of credits" message, and the static sites and the rest of the free tier keep working.
+* *Credit card required*: No
 
 ## Netlify
 
