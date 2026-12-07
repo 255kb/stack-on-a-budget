@@ -279,6 +279,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [Crawlbase](pages/web-scraping.md#crawlbase)
     - [Firecrawl](pages/web-scraping.md#firecrawl)
     - [Groundsocial](pages/web-scraping.md#groundsocial)
+    - [Keenable](pages/web-scraping.md#keenable)
     - [LurkAPI](pages/web-scraping.md#lurkapi)
     - [PageShot](pages/web-scraping.md#pageshot)
     - [Scraper API](pages/web-scraping.md#scraper-api)
