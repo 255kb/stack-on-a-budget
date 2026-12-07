@@ -19,6 +19,7 @@
 - [Prisma Compute](#prisma-compute)
 - [Qoddi](#qoddi)
 - [Render](#render)
+- [Simafri](#simafri)
 - [The Vibe Hosting](#the-vibe-hosting)
 - [Vercel](#vercel)
 
@@ -168,6 +169,16 @@
 * *Free tier*: 100GB outbound bandwidth per month (unlimited inbound)
 * *Pros*: Includes CDN, Deploy with git, Custom domains, Automatic HTTPS
 * *Limitations*: Free tier does not allow tracking deployments from Github. You can use [this tool](https://github.com/marketplace/actions/render-github-action) instead if you prefer
+* *Credit card required*: No
+
+## Simafri
+
+[Product page](https://www.simafri.com/en/free-vps/)
+
+* *Free tier*: 1 VPS per domain name: 0.5 vCPU, 512 MB RAM + 1 GB swap, 5 GB NVMe, root SSH, Docker, public IPv6; websites served over IPv4 on HTTP and HTTPS
+* *Pros*: No sleep and no end date; Docker and Docker Compose run in the container; coding agents can apply through an MCP server
+* *Limitations*: Waiting list, new places every day; domain proven by a TXT record; the home page must link to Simafri and to a free Markleex page (rel="sponsored"), or the VPS is suspended after 7 days; outbound port 25 closed; speed capped at 2 MB/s
+* *Exceeding the free tier*: CPU, RAM and disk are hard limits; the server keeps running within them
 * *Credit card required*: No
 
 ## The Vibe Hosting
