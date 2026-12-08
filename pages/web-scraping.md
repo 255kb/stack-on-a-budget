@@ -7,6 +7,7 @@
 - [Firecrawl](#firecrawl)
 - [Groundsocial](#groundsocial)
 - [Hermesforge](#hermesforge)
+- [Keenable](#keenable)
 - [LurkAPI](#lurkapi)
 - [PageShot](#pageshot)
 - [Scraper API](#scraper-api)
@@ -59,6 +60,16 @@
 * *Free tier*: 50 req/day with free API key; anonymous use without key at 10 req/day
 * *Pros*: Capture any URL as PNG, JPEG, WebP, or PDF; full-page, element selector, dark mode, custom viewports; async queue with webhook delivery; HTML-to-image rendering; no signup required for basic use
 * *Limitations*: Rate limited on free tier; higher daily limits via one-time 30-day keys
+* *Credit card required*: No
+
+## Keenable
+
+[Keenable pricing](https://keenable.ai/pricing)
+
+* *Free tier*: 100,000 search or page fetch requests per month per organization, reset monthly
+* *Pros*: Web search API built for AI agents: ranked results with titles, URLs, snippets and publish dates, plus page fetch that returns any page as clean Markdown. A search counts as one request whether it returns 1 or 50 results. Official Python, TypeScript, Go and Rust SDKs, a CLI and a hosted MCP server.
+* *Limitations*: 10 requests per second per organization by default.
+* *Exceeding the free tier*: API returns 402 until credits are bought ($4 per 1,000 requests) or the monthly allowance resets. Optional auto top-up.
 * *Credit card required*: No
 
 ## LurkAPI
