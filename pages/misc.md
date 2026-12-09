@@ -21,6 +21,7 @@
 - [QRMint](#qrmint)
 - [Svix](#svix)
 - [Taskade](#taskade)
+- [Tivrin](#tivrin)
 
 <!-- /TOC -->
 
@@ -198,3 +199,13 @@
 - _Pros_: Simple and real-time task management
 - _Limitations_: No limits
 - _Exceeding the free tier_: need to pay, will included unlimited workspaces, file uploads, and more advanced features
+
+## Tivrin
+
+[Connector & MCP docs](https://tivrin.com/connector)
+
+- _Free tier_: Unauthenticated Streamable HTTP MCP server (`/mcp/public`) and public [OpenAPI spec](https://tivrin.com/openapi.json) for live global job search, employer visa-sponsor checks, and stated-salary benchmarks across 500,000+ open roles, 34,000+ employers, and 28 global markets
+- _Pros_: Zero-auth public MCP tools for Claude, ChatGPT, Cursor, Codex, and custom agents; structured JSON/REST endpoints and topic RSS/JSON feeds included
+- _Limitations_: Write workflows, saved Career Vault autofill, and personalized resume-match tools require OAuth sign-in on `/mcp`; rate limited under public fair-use burst caps
+- _Exceeding the free tier_: API bursts past the fair-use cap return HTTP 429; optional paid web plans and recruiter Autopilot quotas raise limits
+- _Credit card required_: No
