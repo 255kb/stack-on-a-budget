@@ -7,6 +7,7 @@
 - [FakeJSON](#fakejson)
 - [Image Charts](#image-charts)
 - [Localizely](#localizely)
+- [Mint Free 3D Models](#mint-free-3d-models)
 - [Motomarks](#motomarks)
 - [OGForge](#ogforge)
 - [prismic.io](#prismicio)
