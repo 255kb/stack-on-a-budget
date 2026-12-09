@@ -77,6 +77,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [FakeJSON](pages/content-as-a-service.md#fakejson)
     - [Image Charts](pages/content-as-a-service.md#image-charts)
     - [Localizely](pages/content-as-a-service.md#localizely)
+    - [Mint Free 3D Models](pages/content-as-a-service.md#mint-free-3d-models)
     - [Motomarks](pages/content-as-a-service.md#motomarks)
     - [OGForge](pages/content-as-a-service.md#ogforge)
     - [prismic.io](pages/content-as-a-service.md#prismicio)
