@@ -56,6 +56,16 @@
 * *Free tier*: 250 string keys, 1 project, unlimited languages and users. 
 * *Pros*: Easy to use. Over-the-air translation updates. Completely free for Open Source projects without limitations.
 
+## Mint Free 3D Models
+
+[Catalog page](https://mint.gg/free-3d-models)
+
+* *Free tier*: 8,573 CC0 1.0 GLB 3D models across 38 categories, downloadable directly or via a public no-key JSON catalog (`https://mint.gg/free-3d-models/catalog.json`). Free signup credits are also included for custom text/image-to-3D generation via the web app, REST API, or remote MCP server (`https://mint.gg/3d-mcp-server`).
+* *Pros*: Commercial use allowed with no attribution or account required for the CC0 3D library; ready-to-load glTF/GLB binaries for Three.js, Unity, Godot, and Blender.
+* *Limitations*: CC0 1.0 covers the free 3D library only; custom AI generation and revision require a Mint account and Mint Credits.
+* *Exceeding the free tier*: The CC0 3D library has no usage quota; custom generation stops when free signup credits are exhausted until additional credits are purchased.
+* *Credit card required*: No
+
 ## Motomarks
 
 [Pricing page](https://motomarks.io/pricing)
