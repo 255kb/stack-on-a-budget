@@ -290,6 +290,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [SocialCrawl](pages/web-scraping.md#socialcrawl)
     - [Social Fetch](pages/web-scraping.md#social-fetch)
     - [SocialScrape](pages/web-scraping.md#socialscrape)
+    - [SocialTap](pages/web-scraping.md#socialtap)
     - [PhantomJsCloud](pages/web-scraping.md#phantomjscloud)
 - [**Website audit**](pages/website-audit.md)
     - [Checkbot](pages/website-audit.md#checkbot)

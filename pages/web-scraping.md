@@ -15,6 +15,7 @@
 - [SocialCrawl](#socialcrawl)
 - [Social Fetch](#social-fetch)
 - [SocialScrape](#socialscrape)
+- [SocialTap](#socialtap)
 - [PhantomJsCloud](#phantomjscloud)
 
 <!-- /TOC -->
@@ -143,4 +144,14 @@
 * *Pros*: One API key and one JSON shape for posts across 29 platforms, including TikTok, Instagram, YouTube, Facebook, LinkedIn, X and Reddit. Returns profiles, posts, comments, search results and transcripts. Monitors send new posts to a webhook. Python and JavaScript SDKs, an OpenAPI file and an MCP server.
 * *Limitations*: The free credits are one-time, not monthly. Every request needs an API key.
 * *Exceeding the free tier*: API returns 402 until more credits are purchased. Credit packs start at $13 for 1,000 credits and never expire; monthly plans start at $27 for 18,000 credits.
+* *Credit card required*: No
+
+## SocialTap
+
+[SocialTap pricing](https://socialtap.dev/pricing/?ref=oss-stack-on-a-budget)
+
+* *Free tier*: 100 credits on signup; credits never expire. Most endpoints cost 1 credit per successful request. Failed requests and cache hits are not charged. Without an API key, 5 requests a day per IP address on 1-credit endpoints.
+* *Pros*: One API key and one JSON schema for public profiles, posts, comments, transcripts, search results and ad libraries from TikTok, Instagram, YouTube, X, Reddit, LinkedIn and other platforms. Takes a link as people share it, a handle or a search query. Python, TypeScript and Go SDKs, an OpenAPI file and a hosted MCP server.
+* *Limitations*: The signup credits are one-time, not monthly. Some endpoints cost more than 1 credit; each endpoint's page lists its price. Accounts that have never paid have a lower requests-per-second ceiling.
+* *Exceeding the free tier*: API returns 402 insufficient_credits until credits are bought (credit packs or a monthly plan). Without a key, requests return 401 once the day's requests are used.
 * *Credit card required*: No
