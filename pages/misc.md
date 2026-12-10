@@ -2,6 +2,7 @@
 
 <!-- TOC depthFrom:2 -->
 
+- [AllRatesToday](#allratestoday)
 - [APIVerve](#apiverve)
 - [Argonaut](#argonaut)
 - [Equibles](#equibles)
@@ -24,6 +25,16 @@
 - [Tivrin](#tivrin)
 
 <!-- /TOC -->
+
+## AllRatesToday
+
+[Open API page](https://allratestoday.com/open-api/)
+
+- _Free tier_: JSON exchange rates from the European Central Bank reference table (30 currencies, any of them as the base) without a key or account, for commercial use too
+- _Pros_: CORS is enabled, so a static site can call it directly. Every response carries the date of the table. The latest tables of most covered central banks are available the same way
+- _Limitations_: Updated once per working day, no real-time rates. A visible link back is required where the rates are shown on a public page. The separate free API key plan (real-time rates, 160+ currencies) is for non-commercial use only
+- _Exceeding the free tier_: The documented limit is 1 request a minute per IP address, with a `429` and a `Retry-After` header above it. The table changes once a day, so responses can be cached for hours
+- _Credit card required_: No
 
 ## APIVerve
 
