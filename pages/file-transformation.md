@@ -2,12 +2,22 @@
 
 <!-- TOC depthFrom:2 -->
 
+- [AudioConvert](#audioconvert)
 - [Cloudinary](#cloudinary)
 - [CurlShot](#curlshot)
 - [Filestack](#filestack)
 - [PDFSpark](#pdfspark)
 
 <!-- /TOC -->
+
+## AudioConvert
+
+[Home page](https://audioconvert.app/)
+
+* *Free tier*: Free browser-based audio format conversion, MP4-to-MP3/WAV extraction, bitrate adjustment, and batch audio processing with no signup required
+* *Pros*: Zero account creation needed, supports common podcast/web audio formats (MP3, WAV, M4A, OGG, FLAC), and runs fast without installing local ffmpeg tooling
+* *Limitations*: Web-only interface geared toward interactive/creator workflows rather than high-throughput backend batch APIs
+* *Credit card required*: No
 
 ## Cloudinary
 
