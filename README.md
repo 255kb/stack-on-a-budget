@@ -180,6 +180,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [CloudAMQP](pages/messaging-queue-services.md#cloudamqp)
     - [Google Cloud Pub/Sub](pages/messaging-queue-services.md#google-cloud-pubsub)
 - [**Misc**](pages/misc.md)
+    - [AllRatesToday](pages/misc.md#allratestoday)
     - [APIVerve](pages/misc.md#apiverve)
     - [Argonaut](pages/misc.md#argonaut)
     - [Equibles](pages/misc.md#equibles)
