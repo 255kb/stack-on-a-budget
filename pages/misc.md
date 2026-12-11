@@ -6,6 +6,7 @@
 - [APIVerve](#apiverve)
 - [Argonaut](#argonaut)
 - [Equibles](#equibles)
+- [EU B2B Compliance API](#eu-b2b-compliance-api)
 - [ExchangeRate-API](#exchangerate-api)
 - [Fair Value Calculator](#fair-value-calculator)
 - [FingerprintJS Pro](#fingerprintjs-pro)
@@ -62,6 +63,16 @@
 - _Pros_: Filing data comes from SEC filings and company releases, and answers link back to the source document. The same data is reachable over MCP for AI assistants and over plain JSON REST with an API key; CORS is enabled
 - _Limitations_: End-of-day prices only; option chains and delayed or real-time quotes need a paid plan. The daily counter resets at 00:00 UTC
 - _Exceeding the free tier_: The REST API returns `429` and the MCP server replies that the daily cap is reached until the counter resets; there are no overage charges
+- _Credit card required_: No
+
+## EU B2B Compliance API
+
+[Pricing & API reference](https://compliance.bltech.tech/pricing)
+
+- _Free tier_: 12 requests/minute on deterministic endpoints (31 European VAT checksums, French SIREN/SIRET, IBAN, Belgian OGM, Swiss QRR, Factur-X / Peppol UBL / XRechnung 3.0 XML & PDF/A-3 validation, parsing, conversion, EPC069-12 SEPA QR, and ISO 20022 SEPA pain.001 / pain.008 up to 5 transactions/file) plus 25/day live-registry checks (INSEE SIRENE, EU VIES Art. 138, OpenPeppol Directory) with zero signup or API key required
+- _Pros_: Runs over standard REST (OpenAPI 3.1) and Streamable HTTP MCP with CORS enabled, zero dependencies, SHA-256 receipts, and interactive web tools for testing without writing code
+- _Limitations_: Free tier is capped at 5 items per batch, 5 transactions per SEPA XML file, 12 req/min, and 25 live-registry/composite calls per day per IP
+- _Exceeding the free tier_: API returns HTTP 429 (rate limit) or HTTP 402 (daily/batch tier limit) with a structured JSON error; no automatic billing occurs unless you activate a paid Polar License Key
 - _Credit card required_: No
 
 ## ExchangeRate-API
