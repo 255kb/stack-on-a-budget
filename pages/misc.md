@@ -11,6 +11,7 @@
 - [Fair Value Calculator](#fair-value-calculator)
 - [FingerprintJS Pro](#fingerprintjs-pro)
 - [Free LLM API Hub](#free-llm-api-hub)
+- [FTL](#ftl)
 - [FXMacroData](#fxmacrodata)
 - [Geocodio](#geocodio)
 - [Indexed](#indexed)
@@ -110,6 +111,16 @@
 - _Pros_: every entry is dated and linked to the provider's own docs, compare pages per provider, changes published as RSS
 - _Limitations_: it is a dataset, not an inference API; read-only
 - _Exceeding the free tier_: no quota, the files are static
+- _Credit card required_: No
+
+## FTL
+
+[Live app and API](https://ftl.holosol.xyz)
+
+- _Free tier_: No API key, account, or card required for public Solana LP and token discovery REST endpoints (`/api/feed` live LP event firehose across 37 Solana DEXs, `/api/tokens/hot` trending token scores, and `/api/holdings/solana/<wallet>`)
+- _Pros_: Plain JSON over HTTPS with CORS enabled, real-time Geyser-backed liquidity add/remove events across Meteora, Orca, Raydium, and PumpSwap, plus atomic LP zap transaction composition
+- _Limitations_: Focused on Solana mainnet liquidity pools and DEX venues; rate limits apply to high-volume polling
+- _Exceeding the free tier_: Standard rate limiting applies; dedicated high-throughput multi-chain RPC access is available pay-per-call via Holosol (`https://holosol.xyz`) with no monthly subscription
 - _Credit card required_: No
 
 ## FXMacroData
