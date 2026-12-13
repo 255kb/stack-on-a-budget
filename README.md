@@ -134,6 +134,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [Metabase](pages/data-mining.md#metabase)
 - [**Dependency management**](pages/dependency-management.md)
     - [Dependabot](pages/dependency-management.md#dependabot)
+    - [Ravenstash](pages/dependency-management.md#ravenstash)
 - [**DNS hosting**](pages/dns-hosting.md)
     - [Linkora](pages/dns-hosting.md#linkora)
     - [LuaDNS](pages/dns-hosting.md#luadns)
