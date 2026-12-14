@@ -6,6 +6,7 @@
 - [CiteReady](#citeready)
 - [Growth Radar](#growth-radar)
 - [QuantaScan](#quantascan)
+- [QuorumProof Domain Security Audit](#quorumproof-domain-security-audit)
 - [RatedWithAI](#ratedwithai)
 - [SearchVitals](#searchvitals)
 - [Vaneform](#vaneform)
@@ -49,6 +50,16 @@
 - *Pros*: Every finding is labeled Pass, Needs attention, Fail, Info, Inconclusive or Not assessed, with a fix written for non-specialists. A check that cannot finish is shown as inconclusive, not as a fail. The methodology page lists every check and its outcome rule.
 - *Limitations*: 5 scans a minute and 20 a day per requester. Passive, external view on ports 443 and 80 only: no vulnerability scanning, no monitoring or alerts, no public API. DKIM is found only at the common selectors it tries.
 - *Exceeding the free tier*: Further scans are refused with a message until the limit resets.
+- *Credit card required*: No
+
+## QuorumProof Domain Security Audit
+
+[Product page](https://quorumproof.com/tools/domain-security-audit/)
+
+- *Free tier*: Unlimited live DNS and email security posture checks per public domain covering DMARC, SPF, DNSSEC, CAA, and SMTP TLS-RPT records, plus standalone DMARC and SPF draft checkers and a read-only Streamable HTTP MCP endpoint (`https://quorumproof.com/mcp`). No account required.
+- *Pros*: Inspects published TXT policies alongside local draft records before DNS publication, highlights missing enforcement and lookup limits clearly, and runs without signup.
+- *Limitations*: Passive external DNS and policy lookup only; does not perform intrusive vulnerability scanning, authenticated crawling, or scheduled alert monitoring.
+- *Exceeding the free tier*: Single-domain lookups and browser checkers remain free with no recurring subscription required for ad-hoc checks.
 - *Credit card required*: No
 
 ## RatedWithAI
