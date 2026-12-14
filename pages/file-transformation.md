@@ -2,6 +2,7 @@
 
 <!-- TOC depthFrom:2 -->
 
+- [Audio Visualizer Online](#audio-visualizer-online)
 - [AudioConvert](#audioconvert)
 - [Cloudinary](#cloudinary)
 - [CurlShot](#curlshot)
@@ -9,6 +10,15 @@
 - [PDFSpark](#pdfspark)
 
 <!-- /TOC -->
+
+## Audio Visualizer Online
+
+[Home page](https://audiovisualizeronline.com/)
+
+* *Free tier*: Free unlimited browser-local audio visualization and media conversion (MP3/WAV/FLAC to MP4, transparent Alpha MOV, GIF, SVG, and 16-bit WAV, plus LUFS/BPM analysis and 3-mode audio latency testing) with no signup or watermarks
+* *Pros*: Runs 100% client-side via WebCodecs, WebGL2, and Canvas 2D so files are never uploaded to external servers; ad-free; backed by an open-source MIT starter repo on GitHub
+* *Limitations*: Export speed and max video resolution depend on local browser WebCodecs support and tab memory rather than cloud worker farms
+* *Credit card required*: No
 
 ## AudioConvert
 
@@ -55,11 +65,3 @@
 * *Pros*: Convert any HTML content or URL to a high-quality PDF document via a simple API call; no API key or signup needed; supports custom page sizes and options
 * *Limitations*: Rate limited on the free tier
 * *Credit card required*: No
-### Audio Visualizer Online
-
-[Audio Visualizer Online](https://audiovisualizeronline.com/)
-
-- *Free tier*: Free unlimited browser-local audio visualization and audio/media conversion (MP3/WAV/FLAC to MP4, transparent Alpha MOV, GIF, SVG, and 16-bit WAV, plus LUFS/BPM analysis and 3-mode audio latency testing) with no signup or watermarks.
-- *Pros*: Runs 100% client-side using WebCodecs, WebGL2, and Canvas 2D so files are never uploaded to external servers; zero ads; companion MIT starter repository on GitHub.
-- *Limitations*: Export speed and max video resolution depend on the user's local browser/hardware WebCodecs support; large batch rendering is limited by browser tab memory.
-
