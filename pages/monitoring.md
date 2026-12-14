@@ -9,6 +9,7 @@
 - [Honeybadger.io](#honeybadgerio)
 - [Keptick](#keptick)
 - [Librato](#librato)
+- [Mailpassed](#mailpassed)
 - [MonitorMonk](#monitormonk)
 - [New Relic](#new-relic)
 - [NoCert](#nocert)
@@ -82,6 +83,16 @@
 
 * *Free tier*: (Developer plan) 100 metric streams at 60s resolution 1 day retention, 10 alerts, 1 dashboard.
 * *Pros*: allows for submission of metrics from multiple sources, metrics can be submitted via an agent or directly to the API.
+
+## Mailpassed
+
+[Product page](https://mailpassed.com/monitor)
+
+* *Free tier*: DMARC aggregate report monitoring for 1 domain, no message limit, private dashboard of the last 30 days. Reports are kept for about 13 months.
+* *Pros*: Names well-known services that send as your domain, says what to change for each failing sender, and notices when the DNS record was added under the wrong name. JSON export and self-service deletion.
+* *Limitations*: No email alerts yet: you open the dashboard yourself. No forensic (RUF) reports.
+* *Exceeding the free tier*: A second domain needs the paid plan (5 domains). The free domain keeps working.
+* *Credit card required*: No.
 
 ## MonitorMonk
 
