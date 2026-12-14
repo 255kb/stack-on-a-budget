@@ -221,6 +221,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [Honeybadger.io](pages/monitoring.md#honeybadgerio)
     - [Keptick](pages/monitoring.md#keptick)
     - [Librato](pages/monitoring.md#librato)
+    - [Mailpassed](pages/monitoring.md#mailpassed)
     - [MonitorMonk](pages/monitoring.md#monitormonk)
     - [New Relic](pages/monitoring.md#new-relic)
     - [NoCert](pages/monitoring.md#nocert)
