@@ -162,6 +162,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [Sentry](pages/error-reporting.md#sentry)
     - [Telemetry Tracker](pages/error-reporting.md#telemetry-tracker)
 - [**File transformation**](pages/file-transformation.md)
+    - [Audio Visualizer Online](pages/file-transformation.md#audio-visualizer-online)
     - [AudioConvert](pages/file-transformation.md#audioconvert)
     - [Cloudinary](pages/file-transformation.md#cloudinary)
     - [CurlShot](pages/file-transformation.md#curlshot)
