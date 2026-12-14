@@ -5,6 +5,7 @@
 - [Checkbot](#checkbot)
 - [CiteReady](#citeready)
 - [Growth Radar](#growth-radar)
+- [QuantaScan](#quantascan)
 - [RatedWithAI](#ratedwithai)
 - [SearchVitals](#searchvitals)
 - [Vaneform](#vaneform)
@@ -38,6 +39,16 @@
 - *Pros*: Every failing check comes with the steps to fix it, which you can copy straight into a coding agent.
 - *Limitations*: Free use is rate-limited per address and per site, and an audit less than a day old is returned as it is. Ongoing tracking of your sites is a paid plan.
 - *Exceeding the free tier*: The audit reports that the limit is reached and when to try again.
+- *Credit card required*: No
+
+## QuantaScan
+
+[Product page](https://quantashield.org/quantascan/?utm_source=github&utm_medium=directory&utm_campaign=quantascan_launch)
+
+- *Free tier*: A full external check of one domain per scan: certificate, TLS 1.0 to 1.3, HTTPS redirect and HSTS, hybrid post-quantum key exchange, SPF, DKIM, DMARC, MX, DNSSEC and CAA. Results have a share link for 30 days. No account required.
+- *Pros*: Every finding is labeled Pass, Needs attention, Fail, Info, Inconclusive or Not assessed, with a fix written for non-specialists. A check that cannot finish is shown as inconclusive, not as a fail. The methodology page lists every check and its outcome rule.
+- *Limitations*: 5 scans a minute and 20 a day per requester. Passive, external view on ports 443 and 80 only: no vulnerability scanning, no monitoring or alerts, no public API. DKIM is found only at the common selectors it tries.
+- *Exceeding the free tier*: Further scans are refused with a message until the limit resets.
 - *Credit card required*: No
 
 ## RatedWithAI
