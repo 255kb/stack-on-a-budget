@@ -7,6 +7,7 @@
 - [CurlShot](#curlshot)
 - [Filestack](#filestack)
 - [PDFSpark](#pdfspark)
+- [VideoTranslator](#videotranslator)
 
 <!-- /TOC -->
 
@@ -54,4 +55,14 @@
 * *Free tier*: Free HTML and URL to PDF conversion API with no authentication required
 * *Pros*: Convert any HTML content or URL to a high-quality PDF document via a simple API call; no API key or signup needed; supports custom page sizes and options
 * *Limitations*: Rate limited on the free tier
+* *Credit card required*: No
+
+## VideoTranslator
+
+[Product page](https://videotranslator.org/tools/srt-translator)
+
+* *Free tier*: Browser-based FFmpeg.wasm audio/video/subtitle conversion and audio extraction tools (`/tools`) with no signup required, AI context-aware `.srt`/`.vtt`/`.ass` subtitle translation up to 50 cues without an account (or 500 cues with a free account), plus 100 one-time trial credits and a 2-minute video preview on signup
+* *Pros*: Preserves cue timestamps and styling tags across 31 languages (including RTL Arabic and CJK), runs media format conversions locally in the browser without uploading files, and offers optional pay-as-you-go non-expiring credit packs starting at $2 instead of monthly subscriptions
+* *Limitations*: Full video transcription, burned-in MP4 rendering, and AI voice dubbing beyond the 100 free trial credits require prepaid credits (up to 120 minutes / 2 GB per file)
+* *Exceeding the free tier*: Requests stop with an explicit quota prompt (HTTP 402); nothing is charged automatically unless you manually buy a one-time credit pack
 * *Credit card required*: No

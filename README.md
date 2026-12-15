@@ -167,6 +167,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [CurlShot](pages/file-transformation.md#curlshot)
     - [Filestack](pages/file-transformation.md#filestack)
     - [PDFSpark](pages/file-transformation.md#pdfspark)
+    - [VideoTranslator](pages/file-transformation.md#videotranslator)
 - [**Logging**](pages/logging.md)
     - [Application Insights](pages/logging.md#application-insights)
     - [Bugfender](pages/logging.md#bugfender)
