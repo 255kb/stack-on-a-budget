@@ -304,6 +304,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [CiteReady](pages/website-audit.md#citeready)
     - [Growth Radar](pages/website-audit.md#growth-radar)
     - [QuantaScan](pages/website-audit.md#quantascan)
+    - [QuorumProof Domain Security Audit](pages/website-audit.md#quorumproof-domain-security-audit)
     - [RatedWithAI](pages/website-audit.md#ratedwithai)
     - [SearchVitals](pages/website-audit.md#searchvitals)
     - [Vaneform](pages/website-audit.md#vaneform)
