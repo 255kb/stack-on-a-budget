@@ -59,7 +59,7 @@
 - *Free tier*: Unlimited live DNS and email security posture checks per public domain covering DMARC, SPF, DNSSEC, CAA, and SMTP TLS-RPT records, plus standalone DMARC and SPF draft checkers and a read-only Streamable HTTP MCP endpoint (`https://quorumproof.com/mcp`). No account required.
 - *Pros*: Inspects published TXT policies alongside local draft records before DNS publication, highlights missing enforcement and lookup limits clearly, and runs without signup.
 - *Limitations*: Passive external DNS and policy lookup only; does not perform intrusive vulnerability scanning, authenticated crawling, or scheduled alert monitoring.
-- *Exceeding the free tier*: Single-domain lookups and browser checkers remain free with no recurring subscription required for ad-hoc checks.
+- *Exceeding the free tier*: `/api/public-domain-audit` allows 20 requests per minute per IP and returns HTTP 429 (`RATE_LIMIT_EXCEEDED`) until the 60-second window resets; browser-local DMARC/SPF draft checkers have no request cap.
 - *Credit card required*: No
 
 ## RatedWithAI
