@@ -253,3 +253,12 @@
 - _Limitations_: Write workflows, saved Career Vault autofill, and personalized resume-match tools require OAuth sign-in on `/mcp`; rate limited under public fair-use burst caps
 - _Exceeding the free tier_: API bursts past the fair-use cap return HTTP 429; optional paid web plans and recruiter Autopilot quotas raise limits
 - _Credit card required_: No
+
+## Zumpo
+
+[Account pricing and X usage](https://zumpo.io/pricing)
+
+- _Free tier_: Connect two social accounts to the publishing API without a monthly account charge.
+- _Pros_: Check delivery results for each destination and use the same idempotency key when retrying a request.
+- _Limitations_: Each connected profile counts separately. Publishing to X with a live key draws from a prepaid balance even within the two-account tier.
+- _Exceeding the free tier_: Start a monthly plan in the dashboard to connect a third account. The first two accounts remain free.
