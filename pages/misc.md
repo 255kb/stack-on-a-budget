@@ -2,6 +2,7 @@
 
 <!-- TOC depthFrom:2 -->
 
+- [A7s Analytics (A7s.ai)](#a7s-analytics-a7sai)
 - [AllRatesToday](#allratestoday)
 - [APIVerve](#apiverve)
 - [Argonaut](#argonaut)
@@ -27,6 +28,16 @@
 - [Tivrin](#tivrin)
 
 <!-- /TOC -->
+
+## A7s Analytics (A7s.ai)
+
+[Pricing & limits](https://a7s.ai/docs/plans-and-limits) - [MCP docs](https://a7s.ai/docs/mcp)
+
+- _Free tier_: 5 sites, 100,000 human page views per month, 1 workspace seat, 30-day raw event retention (daily totals kept indefinitely), 100 MCP or HTTP Stats API queries per month, plus up to 1,000,000 AI/bot visits and 1,000,000 custom events per month (not billed against page views). No time limit.
+- _Pros_: Lightweight `<2 KB` script (`a7s.js`) with optional first-party reverse-proxy setup, cookie-free tracking, AI crawler and referral visibility, read-only HTTP Stats API, and hosted Streamable HTTP MCP endpoint (`https://a7s.ai/mcp`) included on the free tier.
+- _Limitations_: 1 seat and 30-day raw event retention on the free tier; native payment revenue attribution connectors (Stripe, Creem, Waffo, Dodo Payments), longer raw retention, and additional workspaces require a paid plan.
+- _Exceeding the free tier_: Owners and admins receive emails at 80% and 100% of monthly page views; there are no automatic overage charges, and collection continues through a 7-day grace period before pausing new events until upgrade or the next UTC month (existing stats remain readable).
+- _Credit card required_: No
 
 ## AllRatesToday
 
