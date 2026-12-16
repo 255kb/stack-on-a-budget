@@ -4,6 +4,7 @@
 
 - [IPASIS](#ipasis)
 - [Snyk](#snyk)
+- [Trustgate](#trustgate)
 - [Vetto](#vetto)
 
 <!-- /TOC -->
@@ -25,6 +26,16 @@
 - *Free tier:* 200 open source tests, 100 container tests, 300 IaC tests, 100 Snyk Code tests - all per month.
 - *Pros:* GitHub Pull Requests integration, IDE extensions, a CLI
 - *Limitations:* No license reports, JIRA integrations, API or rich reports
+
+## Trustgate
+
+[Pricing page](https://trustgate.live/pricing)
+
+- *Free tier*: 100 credits every 30 days (1 credit is one IP, email, phone or domain check) plus 1,000 IP checks a day at the lowest strictness level. Web checker and full API, 3 rules, 3 lists, 7 days of history.
+- *Pros*: one API and one credit pool for IP/proxy/VPN/Tor, email, phone and domain checks; every 0-100 score comes with the weighted signals behind it; SDKs for Python, Node and PHP; OpenAPI 3.1 spec
+- *Limitations*: the 1,000 free daily IP checks run at the lowest strictness level only; a phone check with a live HLR lookup costs 5 credits; 1 seat; webhooks and bulk uploads are on paid plans
+- *Exceeding the free tier*: checks stop and the API answers `success: false` with a message until the next 30-day period, unless you bought a credit pack. Nothing is charged automatically.
+- *Credit card required*: No
 
 ## Vetto
 
