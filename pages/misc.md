@@ -152,6 +152,16 @@
 - _Pros_: Forward and reverse geocoding, supports data appends such as Census data, congressional districts and timezones
 - _Limitations_: Only covers US and Canada
 
+## Hookdeck
+
+[Pricing page](https://hookdeck.com/pricing)
+
+- _Free tier_: Up to 10,000 events/month, 3-day event retention, and up to 5 events/second per destination on the Event Gateway, plus free no-signup webhook testing on [Hookdeck Inspect](https://inspect.hookdeck.com)
+- _Pros_: Queueing, automatic retries, filtering, payload inspection, event replay, open-source CLI (`hookdeck listen`) for local webhook forwarding, and a hosted MCP server
+- _Limitations_: 3-day retention and 5 events/second per destination throughput on the free plan; inbound webhook/event gateway rather than general API hosting
+- _Exceeding the free tier_: Paid plans start at $39/month with pay-as-you-go event tiers
+- _Credit card required_: No
+
 ## Indexed
 
 [API docs](https://indexed.vc/docs/api)
