@@ -7,6 +7,7 @@
 - [CurlShot](#curlshot)
 - [Filestack](#filestack)
 - [PDFSpark](#pdfspark)
+- [Transcrisper](#transcrisper)
 - [VideoTranslator](#videotranslator)
 
 <!-- /TOC -->
@@ -56,6 +57,16 @@
 * *Pros*: Convert any HTML content or URL to a high-quality PDF document via a simple API call; no API key or signup needed; supports custom page sizes and options
 * *Limitations*: Rate limited on the free tier
 * *Credit card required*: No
+
+## Transcrisper
+
+[Home page](https://transcrisper.com)
+
+- *Free tier*: Unlimited local AI audio and video transcription, live microphone dictation, browser tab audio recording, speaker diarization, and built-in subtitle/media utilities with no account or usage limits
+- *Pros*: 100% private in-browser processing (WebGPU with automatic multi-threaded WASM fallback), works offline once models are cached, supports multiple quantized ASR and diarization models (NVIDIA Parakeet TDT v3, OpenAI Whisper Large v3 Turbo, Qwen3-ASR, Cohere Transcribe 2 Nano, IBM Granite Speech 5.0 TurboCTC, Fluid Speech Pro, Nemotron 3.5 ASR, Sortformer v2.1, and Nemotron 3 Diarizer), silence skipping, speaker renaming, local IndexedDB history, and exports to SRT (including word-timed captions), VTT, TXT, Markdown, PDF, and DOCX
+- *Limitations*: Processing speed depends on local device hardware (WebGPU acceleration requires a compatible Chromium-based browser and GPU, otherwise falls back to slower CPU WASM); requires an initial model download before offline use
+- *Exceeding the free tier*: Not applicable (completely free with no usage limits or paid tiers)
+- *Credit card required*: No
 
 ## VideoTranslator
 
