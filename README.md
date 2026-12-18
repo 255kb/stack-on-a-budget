@@ -292,6 +292,7 @@ The goal is to have enough details about each free tier so developers can choose
 - [**Web Scraping**](pages/web-scraping.md)
     - [Apify](pages/web-scraping.md#apify)
     - [Crawlbase](pages/web-scraping.md#crawlbase)
+    - [FanOwl](pages/web-scraping.md#fanowl)
     - [Firecrawl](pages/web-scraping.md#firecrawl)
     - [Groundsocial](pages/web-scraping.md#groundsocial)
     - [Keenable](pages/web-scraping.md#keenable)

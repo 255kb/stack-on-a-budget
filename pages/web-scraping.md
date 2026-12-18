@@ -4,6 +4,7 @@
 
 - [Apify](#apify)
 - [Crawlbase](#crawlbase)
+- [FanOwl](#fanowl)
 - [Firecrawl](#firecrawl)
 - [Groundsocial](#groundsocial)
 - [Hermesforge](#hermesforge)
@@ -34,6 +35,16 @@
 * *Free tier*: 1,000 Free API Calls
 * *Pros*: Bypass blocks, captchas and allows to scrape javascript pages with a simple API without managing proxies. Supports all websites.
 * *Limitations*: Rate limited to 20 requests per second, may be increased upon request.
+
+## FanOwl
+
+[FanOwl pricing](https://fanowl.dev/pricing)
+
+* *Free tier*: 100 credits on signup; free credits never expire. Most endpoints cost 1 credit. Empty, private, not-found, cached and failed results cost 0 credits.
+* *Pros*: One API key for public profiles, posts, comments, search and transcripts from TikTok, Instagram, YouTube, X, LinkedIn, Facebook and Threads, plus the Meta, Google and LinkedIn ad libraries. OpenAPI spec, llms.txt and a hosted MCP server.
+* *Limitations*: The signup credits are one-time, not monthly. Some endpoints cost more (Meta Ad Library search 3 credits, AI transcription 2 credits per started minute). 10 requests per second per API key, bursts of 20.
+* *Exceeding the free tier*: API returns 402 insufficient_credits until credits are bought: packs from $19 that never expire, or monthly plans from $29.
+* *Credit card required*: No
 
 ## Firecrawl
 
