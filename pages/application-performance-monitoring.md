@@ -3,6 +3,7 @@
 <!-- TOC depthFrom:2 -->
 
 - [Datadog](#datadog)
+- [DeadBro](#deadbro)
 - [Elastic APM](#elastic-apm)
 - [Lightstep](#lightstep)
 - [New Relic](#new-relic)
@@ -16,6 +17,16 @@
 
 * *Free tier*: Monitoring of 5 hosts with 1 day metric rentention.
 * *Pros*: Offer dashboards and integrations with hundreds of apps and services.
+
+## DeadBro
+
+[Pricing page](https://www.deadbro.com/pricing)
+
+* *Free tier*: 50,000 tracked requests and background jobs/month, 1 Rails app, 1 user, 7-day data retention, error tracking, N+1 query detection, 1 uptime check, email alerts.
+* *Pros*: Ruby on Rails APM installed as a single gem (`dead_bro`). Shows request traces with SQL timings, slow endpoints, N+1 queries and errors in one dashboard. Hosted on EU servers.
+* *Limitations*: Rails apps only. Sample rate capped at 25% on the free tier.
+* *Exceeding the free tier*: The monthly allowance is spread evenly over the month. Once the daily share is used up, tracking pauses until the next day. You are never charged.
+* *Credit card required*: No
 
 ## Elastic APM
 
