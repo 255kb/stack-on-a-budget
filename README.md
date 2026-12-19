@@ -233,6 +233,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [OnlineOrNot](pages/monitoring.md#onlineornot)
     - [PingPong](pages/monitoring.md#pingpong)
     - [Phare](pages/monitoring.md#phare)
+    - [QuickStatus.dev](pages/monitoring.md#quickstatusdev)
     - [Sematext SPM](pages/monitoring.md#sematext-spm)
     - [SolidPing](pages/monitoring.md#solidping)
     - [Uptime Robot](pages/monitoring.md#uptime-robot)
