@@ -3,6 +3,7 @@
 <!-- TOC depthFrom:2 -->
 
 - [IPASIS](#ipasis)
+- [Scanify](#scanify)
 - [Snyk](#snyk)
 - [Trustgate](#trustgate)
 - [Vetto](#vetto)
@@ -17,6 +18,16 @@
 - *Pros*: sub-20ms response time, combines IP intelligence and email risk in one call, simple JSON API with no SDK required, live scanner tool at ipasis.com/scan
 - *Limitations*: free tier limited to 1,000 requests/day
 - *Exceeding the free tier*: API returns a rate limit error; paid plans available for higher volumes
+- *Credit card required*: No
+
+## Scanify
+
+[API docs and limits](https://scanify.to/developers)
+
+- *Free tier*: link, domain and URL-expand checks over a REST API with no key and no sign-up: 50 requests a day and 5 a minute per IP address. Each answer gives the redirect chain, domain age, certificate and brand look-alike signals, plus an allow, review or block recommendation with the reasons. The web scanner for links, files and IP addresses is free to use too.
+- *Pros*: no account needed to start; plain JSON over HTTPS; also works as an MCP server for AI agents and as a GitHub Action for checking links in pull requests
+- *Limitations*: without a key, only the check, expand and domain endpoints are open and batches aren't; a free key adds 1,000 starter credits and 30 requests a minute
+- *Exceeding the free tier*: the API answers 429 `daily_limit_reached` until the next day. Nothing is charged.
 - *Credit card required*: No
 
 ## Snyk
