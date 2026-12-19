@@ -18,6 +18,7 @@
 - [SolidPing](#solidping)
 - [Uptime Robot](#uptime-robot)
 - [PingPong](#pingpong)
+- [QuickStatus.dev](#quickstatusdev)
 - [Waitcher](#waitcher)
 - [ZoneBI](#zonebi)
 
@@ -172,6 +173,16 @@
 * *Pros*: Bootstrapped european company, 11 monitoring regions, no feature gating with affordable paid tier.
 * *Limitations*: No IP filtering, TCP monitoring on ports 25, 465, 587 and 2525 is restricted.
 * *Exceeding the free tier*: You will get alerted before consuming all your quota, an overage of 10% is allowed before locking your resources. 
+
+## QuickStatus.dev
+
+[Product page](https://quickstatus.dev/) - [Pricing page](https://quickstatus.dev/pricing/)
+
+- *Free tier*: 10 checks (HTTP, DNS, TCP, heartbeat, MCP server, server agent) every 5 minutes from 1 region, 14 days of check results, 1 public status page with Slack subscribe, email and Telegram alerts (2 chats), REST API and MCP server
+- *Pros*: a confirmed failure opens an incident on the status page and recovery resolves it, so the page updates without manual posts; checks can be created from a coding agent over MCP with one API key
+- *Limitations*: 1 region and 5-minute interval on the free tier; Slack, Discord, PagerDuty and webhook alerts, private pages and custom domains are paid
+- *Exceeding the free tier*: an 11th active check is refused with an error; existing checks keep running. Pause or delete a check, or upgrade
+- *Credit card required*: No
 
 ## Waitcher
 
