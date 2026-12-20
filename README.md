@@ -51,6 +51,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [Vercel](pages/app-hosting.md#vercel)
 - [**Application performance monitoring**](pages/application-performance-monitoring.md)
     - [Datadog](pages/application-performance-monitoring.md#datadog)
+    - [DeadBro](pages/application-performance-monitoring.md#deadbro)
     - [Elastic APM](pages/application-performance-monitoring.md#elastic-apm)
     - [Lightstep](pages/application-performance-monitoring.md#lightstep)
     - [New Relic](pages/application-performance-monitoring.md#new-relic)
