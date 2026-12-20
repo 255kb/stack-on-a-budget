@@ -6,6 +6,7 @@
 - [AllRatesToday](#allratestoday)
 - [APIVerve](#apiverve)
 - [Argonaut](#argonaut)
+- [Bitpont](#bitpont)
 - [Equibles](#equibles)
 - [EU B2B Compliance API](#eu-b2b-compliance-api)
 - [ExchangeRate-API](#exchangerate-api)
@@ -67,6 +68,16 @@
 - _Pros_: App deployment and infrastructure management in one place, bring your own cloud
 - _Limitations_: Currently support only AWS
 - _Exceeding the free tier_: Can continue using; our team will reach out
+
+## Bitpont
+
+[Free API limits](https://www.bitpont.com/developers/free-access/) - [SDK and agent downloads](https://www.bitpont.com/developers/sdk/)
+
+- _Free tier_: Read public DeFi market data without an API key. The default allowance is 30 request units per minute per IP address.
+- _Pros_: Use the server-side JavaScript SDK with TypeScript declarations or connect an agent over MCP. A batch can include up to six public resources.
+- _Limitations_: Each batch item costs one unit. Shared limits of 300 units per minute and 10,000 per 24 hours per server process can run out first. Transactions can incur network and product fees.
+- _Exceeding the free tier_: The API returns HTTP 429. Wait for the delay in `Retry-After` before retrying.
+- _Credit card required_: No
 
 ## Equibles
 
