@@ -16,6 +16,7 @@
 - [Netlify](#netlify)
 - [OpenShift](#openshift)
 - [Oracle](#oracle)
+- [PC Place](#pc-place)
 - [Prisma Compute](#prisma-compute)
 - [Qoddi](#qoddi)
 - [Render](#render)
@@ -143,6 +144,16 @@
 * *Free tier*: 2 Compute(AMD) Micro instances (1/8th OCPU, 1GB memory each), Ampere A1 Compute(Arm) instances (4 OCPUs and 24GB of memory that you can allocate flexibly), 20TB outbound bandwidth (unlimited inbound) [Read more](https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier_topic-Always_Free_Resources.htm)
 * *Pros*: Free forever virtual machines
 * *Limitations*: OS selection restricted to Oracle Enterprise Linux, CentOS and Ubuntu
+
+## PC Place
+
+[Free tier page](https://pc.place/free?utm_source=stack-on-a-budget&utm_medium=listing)
+
+* *Free tier*: one Linux VM per person with 1 GB RAM, 10 GB disk and 100 running hours a month; root, SSH, Docker, a browser desktop and an HTTPS address for each web port
+* *Pros*: a full VM rather than a container; asleep it keeps its memory and uses no hours; works with the E2B, Daytona, Vercel Sandbox and Modal SDKs
+* *Limitations*: sleeps after 15 idle minutes and wakes on SSH, an API call or a web request; shared CPU and a slower network than paid VMs; shared IPv4, no IPv6; port 25 closed; GitHub account must be 30+ days old; deleted after 30 days unused
+* *Exceeding the free tier*: the VM sleeps until the 1st of next month, or adding a card makes it a regular 1 GB VM ($2/month at most)
+* *Credit card required*: No
 
 ## Prisma Compute
 
