@@ -200,6 +200,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [FXMacroData](pages/misc.md#fxmacrodata)
     - [Geocodio](pages/misc.md#geocodio)
     - [Hookdeck](pages/misc.md#hookdeck)
+    - [Ignav](pages/misc.md#ignav)
     - [Indexed](pages/misc.md#indexed)
     - [IndieAPIs](pages/misc.md#indieapis)
     - [ipapi.is](pages/misc.md#ipapiis)
