@@ -191,6 +191,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [AllRatesToday](pages/misc.md#allratestoday)
     - [APIVerve](pages/misc.md#apiverve)
     - [Argonaut](pages/misc.md#argonaut)
+    - [Bitpont](pages/misc.md#bitpont)
     - [Equibles](pages/misc.md#equibles)
     - [EU B2B Compliance API](pages/misc.md#eu-b2b-compliance-api)
     - [ExchangeRate-API](pages/misc.md#exchangerate-api)
