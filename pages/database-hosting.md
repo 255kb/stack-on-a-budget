@@ -23,6 +23,7 @@
 - [Railway](#railway)
 - [Redis Cloud](#redis-cloud)
 - [Supabase Postgres](#supabase-postgres)
+- [Turso](#turso)
 - [Ulabase](#ulabase)
 
 <!-- /TOC -->
@@ -199,6 +200,16 @@
 * *Pros*: Open source, built in realtime capabilities and auth, 40+ extensions and pgbouncer preinstalled
 * *Limitations*: Paused after 1 week of inactivity
 * *Exceeding the free tier*: There are no overage charges. Team will reach out asking user to upgrade to a higher plan if limits are exceeded.
+
+## Turso
+
+[Pricing page](https://turso.tech/pricing)
+
+* *Free tier*: 100 databases, 5 GB storage, 500 million rows read and 10 million rows written per month, 3 GB syncs per month, 1-day point-in-time restore
+* *Pros*: hosted SQLite (libSQL) with many small databases, embedded replicas for local-first apps, SQL over HTTP, works from any runtime
+* *Limitations*: SQLite dialect only, 1-day restore window on the free plan, rows read counts every row scanned, so unindexed queries consume quota fast
+* *Exceeding the free tier*: databases are blocked when any single limit is exceeded, no overage billing on the free plan; upgrading to a paid plan is required to continue
+* *Credit card required*: No
 
 ## Ulabase
 
