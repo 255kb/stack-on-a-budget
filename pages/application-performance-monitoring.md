@@ -2,6 +2,7 @@
 
 <!-- TOC depthFrom:2 -->
 
+- [Agnost AI](#agnost-ai)
 - [Datadog](#datadog)
 - [DeadBro](#deadbro)
 - [Elastic APM](#elastic-apm)
@@ -10,6 +11,15 @@
 - [Sentry](#sentry)
 
 <!-- /TOC -->
+
+## Agnost AI
+
+[Pricing page](https://agnost.ai/pricing/)
+
+* *Free tier*: 100,000 events/month, 3 patterns, 10,000 eval runs/month, 30-day data retention, 3 Auto Improve suggestions/month, LLM judge models included. New workspaces start with 14 days of Pro.
+* *Pros*: Monitoring and evals for AI agents in production (chat agents, voice agents, copilots, MCP servers). Takes traces through its SDK or OpenTelemetry, checks every conversation against plain-English patterns with an LLM judge, alerts in Slack, email or webhooks, and can run evals as a GitHub Actions check on pull requests.
+* *Exceeding the free tier*: Data keeps being received, but patterns and evals pause until the next month or until you upgrade. You are told in Slack and email.
+* *Credit card required*: No
 
 ## Datadog
 
