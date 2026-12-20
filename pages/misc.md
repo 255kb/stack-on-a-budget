@@ -15,6 +15,7 @@
 - [FTL](#ftl)
 - [FXMacroData](#fxmacrodata)
 - [Geocodio](#geocodio)
+- [Ignav](#ignav)
 - [Indexed](#indexed)
 - [IndieAPIs](#indieapis)
 - [ipapi.is](#ipapiis)
@@ -160,6 +161,16 @@
 - _Pros_: Queueing, automatic retries, filtering, payload inspection, event replay, open-source CLI (`hookdeck listen`) for local webhook forwarding, and a hosted MCP server
 - _Limitations_: 3-day retention and 5 events/second per destination throughput on the free plan; inbound webhook/event gateway rather than general API hosting
 - _Exceeding the free tier_: Paid plans start at $39/month with pay-as-you-go event tiers
+- _Credit card required_: No
+
+## Ignav
+
+[Home page](https://ignav.com) - [Pricing](https://ignav.com/pricing) - [MCP docs](https://ignav.com/docs/mcp)
+
+- _Free tier_: 1,000 one-time free successful API or MCP requests per account (shared pool across REST endpoints and hosted Streamable HTTP MCP, no expiration). Public browser Playground works with no signup.
+- _Pros_: Self-serve flight prices API supporting one-way, round-trip, multi-city, and open-jaw searches, 31-day cheapest-date fare calendars (1 request covers up to 31 departure dates), IATA airport lookup, direct airline/booking-site checkout links, public OpenAPI spec, and hosted MCP server (`https://ignav.com/mcp`). Failed calls and empty booking-link lookups are not billed.
+- _Limitations_: The 1,000 free requests are one-time per account rather than resetting monthly; returns live fares and checkout handoff links rather than issuing tickets.
+- _Exceeding the free tier_: Requests pause with a `billing_required` error until you add a payment method—no automatic overage charges. Optional pay-as-you-go starts at $2.00 per 1,000 successful requests ($0 monthly minimum, configurable spend cap).
 - _Credit card required_: No
 
 ## Indexed
