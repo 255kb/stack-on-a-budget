@@ -151,6 +151,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [Mailtrap](pages/emailing.md#mailtrap)
     - [Parsio Email Parser](pages/emailing.md#parsio-email-parser)
     - [Postmark](pages/emailing.md#postmark)
+    - [Resend](pages/emailing.md#resend)
     - [SendGrid](pages/emailing.md#sendgrid)
     - [SparkPost](pages/emailing.md#sparkpost)
     - [TurboSMTP](pages/emailing.md#serversmtp)

@@ -10,6 +10,7 @@
 - [InboxShield](#inboxshield)
 - [Parsio Email Parser](#parsio-email-parser)
 - [Postmark](#postmark)
+- [Resend](#resend)
 - [SendGrid](#sendgrid)
 - [SparkPost](#sparkpost)
 - [Mailazy](#mailazy)
@@ -86,6 +87,16 @@
 * *Free tier*: 100 emails/month
 * *Pros*: pre-built client libraries (Python, Php, Node.js...), SMTP or REST, webhooks, No credit card required
 * *Exceeding the free tier*: billing starts, no service interruptions
+
+## Resend
+
+[Pricing page](https://resend.com/pricing)
+
+* *Free tier*: 3,000 transactional emails/month (max 100/day), 3 custom domains, 1 webhook endpoint, 30-day log retention, 1,000 marketing contacts
+* *Pros*: developer-first REST API and SMTP, official SDKs for major languages, React Email templates, webhooks for delivery events
+* *Limitations*: 100 emails/day cap on the free plan, no dedicated IP, marketing email is metered separately by contacts
+* *Exceeding the free tier*: sending stops with a usage-limit error (HTTP 429), no overage billing on the free plan; upgrading to Pro removes the daily cap
+* *Credit card required*: No
 
 ## SendGrid
 
