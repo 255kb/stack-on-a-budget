@@ -164,6 +164,16 @@
 - _Pros_: Forward and reverse geocoding, supports data appends such as Census data, congressional districts and timezones
 - _Limitations_: Only covers US and Canada
 
+## Health Vietnam
+
+[GitHub & OpenAPI docs](https://github.com/healthvietnam/healthvietnam.com)
+
+- _Free tier_: Unauthenticated Streamable HTTP MCP server (`/mcp`, 12 read-only tools), public [OpenAPI 3.1 spec](https://healthvietnam.com/openapi.json), 16 clinical calculators, and 5 installable `SKILL.md` skills under CC BY 4.0 (8 web languages, 15 directory languages)
+- _Pros_: Zero-auth public read-only health guides, validated clinical formulas (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, ADAG HbA1c), medical directory search, and healthcare salary benchmarks with no signup or key required
+- _Limitations_: Informational/educational scope only (non-diagnostic, Zero-PHI); anonymous `POST /mcp` bursts are rate limited and automated clients should send a standard `User-Agent` header
+- _Exceeding the free tier_: Burst requests past fair-use caps return `HTTP 429` with a `retryAfter` retry window; no paid upgrade wall for core endpoints
+- _Credit card required_: No
+
 ## Hookdeck
 
 [Pricing page](https://hookdeck.com/pricing)

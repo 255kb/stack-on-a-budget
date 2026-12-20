@@ -202,6 +202,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [FTL](pages/misc.md#ftl)
     - [FXMacroData](pages/misc.md#fxmacrodata)
     - [Geocodio](pages/misc.md#geocodio)
+    - [Health Vietnam](pages/misc.md#health-vietnam)
     - [Hookdeck](pages/misc.md#hookdeck)
     - [Ignav](pages/misc.md#ignav)
     - [Indexed](pages/misc.md#indexed)
