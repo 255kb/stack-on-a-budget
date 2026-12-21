@@ -269,12 +269,12 @@
 
 ## Taskade
 
-[Home page](https://taskade.com)
+[Pricing page](https://www.taskade.com/pricing) - [API docs](https://docs.taskade.com)
 
-- _Free tier_: 1 workspace, unlimited tasks, lists, and collaborators
-- _Pros_: Simple and real-time task management
-- _Limitations_: No limits
-- _Exceeding the free tier_: need to pay, will included unlimited workspaces, file uploads, and more advanced features
+- _Free tier_: 1 workspace for 2 users, 3 hosted apps with a database, 1 AI agent, 10 automation runs/month, 250 MB storage, 7 days of version history, REST API and hosted MCP server with 100 calls/day per user
+- _Pros_: real-time collaborative projects and tasks, REST API with an OpenAPI spec, OAuth 2.0 and personal access tokens
+- _Limitations_: no monthly AI credits (credits can be earned), no custom domains, signed webhooks need a paid plan
+- _Exceeding the free tier_: API and MCP calls stop until the next day, more users, apps, automation runs or storage need a paid plan
 
 ## Tivrin
 
