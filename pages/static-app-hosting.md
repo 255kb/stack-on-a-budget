@@ -47,9 +47,9 @@
 
 [Product page](https://brewpage.app) / [API docs](https://brewpage.app/api)
 
-* *Free tier*: HTML and Markdown pages up to 5 MB, multi-file static sites up to 20 MB (200 files, 5 MB per file), files up to 5 MB (video 20 MB), JSON documents and key-value values up to 1 MB, automatic HTTPS link for every publication
-* *Pros*: Publish with one HTTP POST (no signup, no API key), the returned owner token updates the content at the same URL, optional password protection, unlisted links or a public gallery, MCP server (20 tools, remote or npm `brewpage-mcp`) for AI agents, GitHub Action, OpenAPI contract
-* *Limitations*: Every publication expires (default 15 days, maximum 30 days, 90 days with a free account) and is then deleted; static files only (server code such as PHP is never executed); no custom domains; per-IP rate limits with no published figure
+* *Free tier*: HTML and Markdown pages up to 5 MB, multi-file static sites up to 20 MB (300 files, 5 MB per file), files up to 5 MB (video 20 MB), JSON documents and key-value values up to 1 MB, automatic HTTPS link for every publication, 5 custom domains with a free account
+* *Pros*: Publish with one HTTP POST (no signup, no API key), the returned owner token updates the content at the same URL, optional password protection, unlisted links or a public gallery, MCP server (13 tools, remote or npm `brewpage-mcp`) for AI agents, GitHub Action, OpenAPI contract
+* *Limitations*: Every publication expires (default 15 days, maximum 30 days, 90 days with a free account) and is then deleted; server code is limited to one JavaScript file (`lambda.js`) per page or site and needs a free account, PHP and other runtimes are not available; custom domains need a free account; per-IP rate limits with no published figure
 * *Exceeding the free tier*: The API returns an error (`400` naming the limit, `413` for a request over 25 MiB, `429` with `Retry-After`); nothing is charged
 * *Credit card required*: No (no account needed either)
 
