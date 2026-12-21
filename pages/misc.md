@@ -168,10 +168,10 @@
 
 [GitHub & OpenAPI docs](https://github.com/healthvietnam/healthvietnam.com)
 
-- _Free tier_: Unauthenticated Streamable HTTP MCP server (`/mcp`, 12 read-only tools), public [OpenAPI 3.1 spec](https://healthvietnam.com/openapi.json), 16 clinical calculators, and 5 installable `SKILL.md` skills under CC BY 4.0 (8 web languages, 15 directory languages)
-- _Pros_: Zero-auth public read-only health guides, validated clinical formulas (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, ADAG HbA1c), medical directory search, and healthcare salary benchmarks with no signup or key required
-- _Limitations_: Informational/educational scope only (non-diagnostic, Zero-PHI); anonymous `POST /mcp` bursts are rate limited and automated clients should send a standard `User-Agent` header
-- _Exceeding the free tier_: Burst requests past fair-use caps return `HTTP 429` with a `retryAfter` retry window; no paid upgrade wall for core endpoints
+- _Free tier_: Unauthenticated Streamable HTTP MCP server (`/mcp`, 12 read-only tools), public [OpenAPI 3.1 spec](https://healthvietnam.com/openapi.json), 60 clinical calculators (60/60 via MCP & JSON API), 52 interactive health quiz methodologies, and 5 installable `SKILL.md` skills (8 live web languages, 15 directory languages)
+- _Pros_: Zero-auth public health guides, validated clinical formulas (AHA PREVENT 2024, CKD-EPI 2021 eGFR, WHO Asia-Pacific BMI/TDEE, FIB-4, ADAG HbA1c, Sampson-NIH 2020 lipids), Vietnam medical facility & BHYT registry (134,700+ facilities), and healthcare salary benchmarks with no signup or API key required
+- _Limitations_: Informational/educational scope only (non-diagnostic; do not send identifiable patient health information); fair-use daily limits (100 req/day residential IP, 20 req/day datacenter/VPN/proxy ASNs, 300 req/day /24 subnet; verified bots exempt) and automated clients must send a standard application `User-Agent` header
+- _Exceeding the free tier_: Requests beyond daily fair-use caps return `HTTP 429` with a `retryAfter` window; commercial redistribution or dedicated SLA quotas require a separate commercial data license
 - _Credit card required_: No
 
 ## Hookdeck
