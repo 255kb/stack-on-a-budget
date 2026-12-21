@@ -258,6 +258,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [Algolia](pages/searching.md#algolia)
 - [**Security**](pages/security.md)
     - [IPASIS](pages/security.md#ipasis)
+    - [NetAPI](pages/security.md#netapi)
     - [Scanify](pages/security.md#scanify)
     - [Snyk](pages/security.md#snyk)
     - [Trustgate](pages/security.md#trustgate)
