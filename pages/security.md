@@ -3,6 +3,7 @@
 <!-- TOC depthFrom:2 -->
 
 - [IPASIS](#ipasis)
+- [NetAPI](#netapi)
 - [Scanify](#scanify)
 - [Snyk](#snyk)
 - [Trustgate](#trustgate)
@@ -18,6 +19,16 @@
 - *Pros*: sub-20ms response time, combines IP intelligence and email risk in one call, simple JSON API with no SDK required, live scanner tool at ipasis.com/scan
 - *Limitations*: free tier limited to 1,000 requests/day
 - *Exceeding the free tier*: API returns a rate limit error; paid plans available for higher volumes
+- *Credit card required*: No
+
+## NetAPI
+
+[API documentation and limits](https://netapi.com/help/api/)
+
+- *Free tier*: JSON API without a key or account: checks of a domain or IP against the NetAPI compromised lists, Top 1M rank, TLD, registrar and DNS provider figures, and a search of domains registered in the last 7 days (1,000 checks a day per IP, 50 searches a day). A free account adds domain and reverse IP lookups (50 a day). The Top 1M list and the compromised domain and IP lists are free daily downloads (CC BY 4.0)
+- *Pros*: no signup for the free methods; the IP list comes from the provider's own honeypot sensors; the same data is available as an MCP server for AI agents
+- *Limitations*: lower per-minute limits without a key (30 a minute for the checks, 6 for the new-domain search); full domain lists and datasets need a paid plan
+- *Exceeding the free tier*: the API answers `429` with a `Retry-After` header until the minute or the day is over
 - *Credit card required*: No
 
 ## Scanify
