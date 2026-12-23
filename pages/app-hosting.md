@@ -56,7 +56,7 @@
 
 * *Free tier*: 5 apps, 512MB RAM pool, 10GB storage, 1 managed database (PostgreSQL, MariaDB or Redis) with nightly backups kept 7 days
 * *Pros*: deploy your own code from GitHub, GitLab, Codeberg, Gitea or Forgejo with a build on every push, or a public Docker image, or a one-click open-source app; data centres in the EU
-* *Limitations*: free apps sleep after 15 minutes without visitors (wake in about 10 seconds); one database per app; Docker images must be public
+* *Limitations*: free apps sleep after 30 minutes without visitors (wake in about 10 seconds) and pause after 7 days without one; one database on the free plan
 * *Credit card required*: No
 
 ## Faable
