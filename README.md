@@ -287,6 +287,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [Catalyst Slate](pages/static-app-hosting.md#catalyst-slate)
     - [Shipvela](pages/static-app-hosting.md#shipvela)
     - [Surge](pages/static-app-hosting.md#surge)
+    - [Tinyworks](pages/static-app-hosting.md#tinyworks)
     - [Vercel](pages/static-app-hosting.md#vercel)
 - [**User authentication**](pages/user-authentication.md)
     - [Aserto](pages/user-authentication.md#aserto)
