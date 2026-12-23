@@ -25,6 +25,7 @@
 - [ostr.io](#ostrio)
 - [PinnFeed](#pinnfeed)
 - [QRMint](#qrmint)
+- [Rizamo](#rizamo)
 - [Svix](#svix)
 - [Taskade](#taskade)
 - [Tivrin](#tivrin)
@@ -266,6 +267,16 @@
 - _Free tier_: Free QR code generation API with no authentication required
 - _Pros_: Generate QR codes for any content via a simple API call; supports multiple output formats; no API key or signup needed
 - _Limitations_: Rate limited on the free tier
+- _Credit card required_: No
+
+## Rizamo
+
+[Pricing page](https://rizamo.com/pricing/) - [API docs](https://docs.rizamo.com)
+
+- _Free tier_: 2 connected social accounts, with unlimited posts, profiles, seats and agents. REST API and MCP server included.
+- _Pros_: publishing, post results, comments and messages for several social networks in one API.
+- _Limitations_: 600 API calls a minute, 120 of them writes. X posts, replies and reads are paid from a prepaid balance, also on the free plan.
+- _Exceeding the free tier_: from the 3rd account, $4 per account a month, less from the 11th. The first 2 stay free.
 - _Credit card required_: No
 
 ## Svix
