@@ -4,6 +4,7 @@
 
 - [12happy](#12happy)
 - [DMARCmetric](#dmarcmetric)
+- [exit1.dev](#exit1dev)
 - [Google Stackdriver](#google-stackdriver)
 - [Healthchecks.io](#healthchecksio)
 - [Honeybadger.io](#honeybadgerio)
@@ -42,6 +43,16 @@
 * *Pros*: Shows which services send mail as your domain and whether each one passes SPF/DKIM alignment, plus a policy advisor that re-checks your live DMARC record. The DMARC/SPF/DKIM checkers and the DMARC XML report viewer work without an account.
 * *Limitations*: Forensic (RUF) reports, MTA-STS/TLS-RPT checks and team members require a paid plan.
 * *Exceeding the free tier*: Reports keep being collected (nothing is dropped); upgrading lifts the 10,000-message monthly limit. A second domain requires a paid plan.
+* *Credit card required*: No.
+
+## exit1.dev
+
+[Product page](https://exit1.dev) - [Pricing page](https://exit1.dev/pricing)
+
+* *Free tier*: 50 monitors checked every 5 minutes, 300 alert emails per month, 1 webhook, Slack, Discord and Microsoft Teams alerts, 1 public status page, 60 days of history, 1 API key.
+* *Pros*: HTTP, TCP, UDP, WebSocket, ping and heartbeat (cron) checks plus SSL certificate expiry. A failed check is tested again from a second region (Frankfurt or Boston) before an alert is sent. The REST API and the MCP server work on the free plan, so a coding agent can create the monitors.
+* *Limitations*: Only two check regions, and choosing between them is a paid feature. 1 user. The status page keeps the exit1.dev badge. DNS and domain expiry monitoring, maintenance mode and SMS are on paid plans.
+* *Exceeding the free tier*: New monitors are refused above 50, existing ones keep running. New accounts start with 7 days of a paid plan and then move to the free one, without a charge.
 * *Credit card required*: No.
 
 ## Google Stackdriver

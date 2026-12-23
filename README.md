@@ -229,6 +229,7 @@ The goal is to have enough details about each free tier so developers can choose
 - [**Monitoring**](pages/monitoring.md)
     - [12happy](pages/monitoring.md#12happy)
     - [DMARCmetric](pages/monitoring.md#dmarcmetric)
+    - [exit1.dev](pages/monitoring.md#exit1dev)
     - [Google Stackdriver](pages/monitoring.md#google-stackdriver)
     - [Healthchecks.io](pages/monitoring.md#healthchecksio)
     - [Honeybadger.io](pages/monitoring.md#honeybadgerio)
