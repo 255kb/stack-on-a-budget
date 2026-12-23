@@ -191,6 +191,7 @@ The goal is to have enough details about each free tier so developers can choose
 - [**Misc**](pages/misc.md)
     - [A7s Analytics (A7s.ai)](pages/misc.md#a7s-analytics-a7sai)
     - [AllRatesToday](pages/misc.md#allratestoday)
+    - [AnyHook](pages/misc.md#anyhook)
     - [APIVerve](pages/misc.md#apiverve)
     - [Argonaut](pages/misc.md#argonaut)
     - [Bitpont](pages/misc.md#bitpont)

@@ -4,6 +4,7 @@
 
 - [A7s Analytics (A7s.ai)](#a7s-analytics-a7sai)
 - [AllRatesToday](#allratestoday)
+- [AnyHook](#anyhook)
 - [APIVerve](#apiverve)
 - [Argonaut](#argonaut)
 - [Bitpont](#bitpont)
@@ -49,6 +50,16 @@
 - _Pros_: CORS is enabled, so a static site can call it directly. Every response carries the date of the table. The latest tables of most covered central banks are available the same way
 - _Limitations_: Updated once per working day, no real-time rates. A visible link back is required where the rates are shown on a public page. The separate free API key plan (real-time rates, 160+ currencies) is for non-commercial use only
 - _Exceeding the free tier_: The documented limit is 1 request a minute per IP address, with a `429` and a `Retry-After` header above it. The table changes once a day, so responses can be cached for hours
+- _Credit card required_: No
+
+## AnyHook
+
+[Pricing page](https://anyhook.net/pricing)
+
+- _Free tier_: 10,000 events/month, 1 app, events kept for 3 days
+- _Pros_: Stores each incoming webhook, retries failed deliveries and replays past events; a CLI forwards webhooks to localhost, and there is an open source MCP server (Apache-2.0)
+- _Limitations_: 1 app, 3 days of history and at most 1,000 events a day on the free plan; the hosted service itself is not open source
+- _Exceeding the free tier_: Events past the monthly quota are held and can be replayed after upgrading; events past the daily cap are refused
 - _Credit card required_: No
 
 ## APIVerve
