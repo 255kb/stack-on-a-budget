@@ -5,6 +5,7 @@
 - [AudioConvert](#audioconvert)
 - [Cloudinary](#cloudinary)
 - [CurlShot](#curlshot)
+- [DocMint](#docmint)
 - [Filestack](#filestack)
 - [PDFSpark](#pdfspark)
 - [Transcrisper](#transcrisper)
@@ -39,6 +40,16 @@
 * *Pros*: one GET request returns the file, so it also works from `curl`, an `<img>` tag or no-code tools; full-page and single-element capture, ad and cookie-banner blocking; failed renders and cache hits are not counted; OpenAPI spec and a hosted MCP server for AI agents
 * *Limitations*: lower maximum height and pixel density for full-page captures on the free plan
 * *Exceeding the free tier*: the API answers `402 quota_exceeded` until the next monthly period; nothing is charged
+* *Credit card required*: No
+
+## DocMint
+
+[Pricing page](https://docmint.app.mintapis.com/#pricing)
+
+* *Free tier*: 30 credits/month to fill Word, Excel and PowerPoint templates from JSON over a REST API. An Office file costs 1 credit, a PDF costs 2
+* *Pros*: a missing field returns an error that names the field and its location instead of a blank in the document; numbers stay real numeric cells in Excel; listing the fields a template needs is free; failed renders are not counted
+* *Limitations*: PDF conversions run one at a time and queue; no chart support; templates up to 25 MB; `.docx`, `.xlsx` and `.pptx` only (no OpenDocument or legacy Office files)
+* *Exceeding the free tier*: the API answers `402 quota_exceeded` until the next calendar month; nothing is charged
 * *Credit card required*: No
 
 ## Filestack

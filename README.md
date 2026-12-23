@@ -170,6 +170,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [AudioConvert](pages/file-transformation.md#audioconvert)
     - [Cloudinary](pages/file-transformation.md#cloudinary)
     - [CurlShot](pages/file-transformation.md#curlshot)
+    - [DocMint](pages/file-transformation.md#docmint)
     - [Filestack](pages/file-transformation.md#filestack)
     - [PDFSpark](pages/file-transformation.md#pdfspark)
     - [Transcrisper](pages/file-transformation.md#transcrisper)
