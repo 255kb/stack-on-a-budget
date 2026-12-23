@@ -21,6 +21,7 @@
   - [Catalyst Slate](#catalyst-slate)
   - [Shipvela](#shipvela)
   - [Surge](#surge)
+  - [Tinyworks](#tinyworks)
   - [Vercel](#vercel)
 
 <!-- /TOC -->
@@ -182,6 +183,16 @@
 * *Free tier*: Unlimited deployments, Unlimited bandwidth, Automatic HTTPS
 * *Pros*: Deploy from CLI, Custom 404 pages
 * *Limitations*: No custom redirects in free tier, No custom domain in free tier
+
+## Tinyworks
+
+[Product page](https://tinyworks.io/host-html-file/) / [Pricing](https://tinyworks.io/pricing/)
+
+* *Free tier*: 1 live site or PDF up to 5 MB at yourname.tinyworks.host with HTTPS and no end date, 25 contact form messages a month with an inbox, visitor stats for the last 24 hours, 3 saved versions
+* *Pros*: Upload an HTML file, a zip or a PDF in the browser, or publish from Claude and ChatGPT over MCP; private preview before you publish; a PDF opens as pages or as a flipbook, and its QR code stays the same when you replace the file
+* *Limitations*: Static files only (no server code); a small Tinyworks badge on free sites; custom domains on paid plans (from $9/month)
+* *Exceeding the free tier*: A site over 5 MB is live for 7 days and then pauses with its files saved; nothing is charged
+* *Credit card required*: No
 
 ## Vercel
 
