@@ -11,6 +11,7 @@
 - [EU B2B Compliance API](#eu-b2b-compliance-api)
 - [ExchangeRate-API](#exchangerate-api)
 - [Fair Value Calculator](#fair-value-calculator)
+- [FinHot](#finhot)
 - [FingerprintJS Pro](#fingerprintjs-pro)
 - [Free LLM API Hub](#free-llm-api-hub)
 - [FTL](#ftl)
@@ -115,6 +116,16 @@
 - _Pros_: Covers 40,000+ listed stocks worldwide, recalculated daily from 26 valuation models; each verdict carries a fair-value range, a quality score and the 12-month trend. CORS is enabled on the JSON files, and the datasets are also archived on Zenodo with a DOI
 - _Limitations_: Valuations, not market data: no price quotes or price history. The data files are fixed lists, not a per-ticker REST API; single-stock lookups go through the MCP server
 - _Exceeding the free tier_: The MCP server answers with the status `free_daily_limit_reached` and no valuation until the counter resets at 00:00 UTC; a paid plan raises the limits. The data files have no daily quota, only a general rate limit
+- _Credit card required_: No
+
+## FinHot
+
+[Agent & API docs](https://finhot.wangdada8208.xyz/en/agent) - [OpenAPI 4.0.0 spec](https://finhot.wangdada8208.xyz/openapi-v1.json)
+
+- _Free tier_: Anonymous, read-only public REST API v1, Agent Markdown endpoints, RSS feeds, and a remote Streamable HTTP MCP server (7 read-only tools) covering curated China and global financial news clustered by story, plus daily, weekly, and monthly digests. No API key, account, or sign-up required.
+- _Pros_: Bilingual responses (`?lang=en` or Chinese default), `ETag`/`If-None-Match` conditional GET (HTTP 304), gzip/Brotli compression, incremental selected-item sync (`/api/v1/selected/snapshot` + `/api/v1/selected/changes`), and direct links to original primary sources.
+- _Limitations_: Curated financial news intelligence only (no real-time quotes, price history, or push/SSE/WebSocket channels). No fixed numeric quota is published; polling should honor `Cache-Control` `s-maxage` (~60s for dynamic endpoints, ~300s for report editions). Free use covers personal reading, academic research, and non-commercial retrieval; commercial products, bulk redistribution, and model training require prior permission.
+- _Exceeding the free tier_: Rate-limited or busy requests return HTTP 429 or 503 with `application/problem+json` and a `Retry-After` header; back off with jitter.
 - _Credit card required_: No
 
 ## FingerprintJS Pro

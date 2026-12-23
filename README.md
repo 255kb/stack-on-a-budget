@@ -198,6 +198,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [EU B2B Compliance API](pages/misc.md#eu-b2b-compliance-api)
     - [ExchangeRate-API](pages/misc.md#exchangerate-api)
     - [Fair Value Calculator](pages/misc.md#fair-value-calculator)
+    - [FinHot](pages/misc.md#finhot)
     - [FingerprintJS Pro](pages/misc.md#fingerprintjs-pro)
     - [Free LLM API Hub](pages/misc.md#free-llm-api-hub)
     - [FTL](pages/misc.md#ftl)
