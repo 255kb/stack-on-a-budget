@@ -215,6 +215,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [ostr.io](pages/misc.md#ostrio)
     - [PinnFeed](pages/misc.md#pinnfeed)
     - [QRMint](pages/misc.md#qrmint)
+    - [Rizamo](pages/misc.md#rizamo)
     - [Svix](pages/misc.md#svix)
     - [Taskade](pages/misc.md#taskade)
     - [Tivrin](pages/misc.md#tivrin)
