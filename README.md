@@ -329,6 +329,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [QuantaScan](pages/website-audit.md#quantascan)
     - [QuorumProof Domain Security Audit](pages/website-audit.md#quorumproof-domain-security-audit)
     - [RatedWithAI](pages/website-audit.md#ratedwithai)
+    - [Site Access Check](pages/website-audit.md#site-access-check)
     - [SearchVitals](pages/website-audit.md#searchvitals)
     - [Vaneform](pages/website-audit.md#vaneform)
     - [VibeShield](pages/website-audit.md#vibeshield)

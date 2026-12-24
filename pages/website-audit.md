@@ -8,6 +8,7 @@
 - [QuantaScan](#quantascan)
 - [QuorumProof Domain Security Audit](#quorumproof-domain-security-audit)
 - [RatedWithAI](#ratedwithai)
+- [Site Access Check](#site-access-check)
 - [SearchVitals](#searchvitals)
 - [Vaneform](#vaneform)
 - [VibeShield](#vibeshield)
@@ -69,6 +70,16 @@
 * *Free tier*: Free website accessibility scan with WCAG 2.2 compliance scoring, issue detection, and remediation guidance. No account required.
 * *Pros*: AI-powered accessibility checker that scans web pages for WCAG 2.1/2.2 violations across all levels (A, AA, AAA). Provides plain-language explanations and fix suggestions. Covers color contrast, alt text, heading structure, ARIA attributes, and more.
 * *Limitations*: Free tier limited to single-page scans. Bulk scanning and monitoring require a paid plan.
+
+## Site Access Check
+
+[Pricing page](https://siteaccesscheck.com/en?ref=gh-stack-on-a-budget)
+
+- *Free tier*: Automated WCAG 2.2 scan of any public page with axe-core in a real headless browser, returning the number of violations by severity (critical, serious, moderate, minor). No account needed. Also available to coding agents as a remote MCP server (`https://siteaccesscheck.com/mcp`, tools `scan_accessibility` and `get_scan_result`).
+- *Pros*: Pages served behind a bot challenge or with an HTTP error are reported as blocked instead of returning a misleading clean result. Interface in 7 languages (EN, DE, FR, NL, IT, ES, SV).
+- *Limitations*: The free result shows the counts per severity, not the failing elements. Scans run one at a time in a queue. The MCP endpoint allows 10 free scans per day per IP. Automated checks cover only part of the WCAG criteria.
+- *Exceeding the free tier*: The per-element report with fixes is a one-time payment, weekly monitoring is a monthly subscription. The MCP endpoint returns a `free_daily_limit` error once the daily limit is reached.
+- *Credit card required*: No
 
 ## SearchVitals
 
