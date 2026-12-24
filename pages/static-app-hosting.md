@@ -64,10 +64,10 @@
 
 [Pricing page](https://convika.com/pricing/) / [Docs](https://convika.com/docs/)
 
-* *Free tier*: 1 published page at a time (10 kept with drafts), 10,000 page views a month, 50 form entries shown a month, 1 custom subdomain with automatic HTTPS, visitor analytics for the last 90 days, HTML uploads up to 2 MB
+* *Free tier*: 10 live pages (10 total including drafts), 10,000 page views per month, 3 custom domains with automatic HTTPS, 10 tracked links per page, 90 days of visitor analytics, HTML uploads up to 10 MB per page. View and export 200 form entries and receive up to 50 individual email notifications per UTC month across all forms.
 * *Pros*: Upload an .html file, a folder or a .zip in the browser; forms that store entries (CSV/JSON export) and visitor analytics are built in; commercial use is allowed on the free plan
-* *Limitations*: One published page at a time on the free plan; a small Convika bar at the bottom of each page on the free plan
-* *Exceeding the free tier*: Past 10,000 page views in a month, editing and analytics pause, and pages stop 7 days later until the month ends (UTC) or a plan is bought; nothing is charged
+* *Limitations*: Free pages are public and display a Convika bar. Sending HTML code directly through MCP has a separate 2 MB limit per page.
+* *Exceeding the free tier*: At 10,000 page views, editing and analytics pause. Pages stop serving 7 days later until the next UTC month or an upgrade. There is no automatic charge. After the first 200 form entries, each form can store up to 1,000 more per month, visible after upgrading.
 * *Credit card required*: No
 
 ## deed.page
