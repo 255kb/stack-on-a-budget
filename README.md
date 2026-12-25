@@ -173,6 +173,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [DocMint](pages/file-transformation.md#docmint)
     - [Filestack](pages/file-transformation.md#filestack)
     - [PDFSpark](pages/file-transformation.md#pdfspark)
+    - [THE EYE Free Tools](pages/file-transformation.md#the-eye-free-tools)
     - [Transcrisper](pages/file-transformation.md#transcrisper)
     - [VideoTranslator](pages/file-transformation.md#videotranslator)
 - [**Logging**](pages/logging.md)

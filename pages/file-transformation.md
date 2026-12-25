@@ -8,6 +8,7 @@
 - [DocMint](#docmint)
 - [Filestack](#filestack)
 - [PDFSpark](#pdfspark)
+- [THE EYE Free Tools](#the-eye-free-tools)
 - [Transcrisper](#transcrisper)
 - [VideoTranslator](#videotranslator)
 
@@ -67,6 +68,15 @@
 * *Free tier*: Free HTML and URL to PDF conversion API with no authentication required
 * *Pros*: Convert any HTML content or URL to a high-quality PDF document via a simple API call; no API key or signup needed; supports custom page sizes and options
 * *Limitations*: Rate limited on the free tier
+* *Credit card required*: No
+
+## THE EYE Free Tools
+
+[Free tools](https://app.anagumai.com/free-tools)
+
+* *Free tier*: Unlimited browser-based PDF, academic document, and bibliography tools (PDF merge, split, compress, page extraction, BibTeX/RIS/CSL citation formatting, and live Crossref/OpenAlex DOI verification) with zero signup and no usage cap
+* *Pros*: PDF transformations run client-side in the browser with no file uploads to external servers; companion MIT-licensed CLI and GitHub Action available for local and CI automation
+* *Limitations*: Designed for interactive document and academic bibliography workflows rather than high-volume cloud video transcoding or REST webhook APIs
 * *Credit card required*: No
 
 ## Transcrisper
