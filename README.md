@@ -50,6 +50,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [Simafri](pages/app-hosting.md#simafri)
     - [The Vibe Hosting](pages/app-hosting.md#the-vibe-hosting)
     - [Vercel](pages/app-hosting.md#vercel)
+    - [ZepRun](pages/app-hosting.md#zeprun)
 - [**Application performance monitoring**](pages/application-performance-monitoring.md)
     - [Agnost AI](pages/application-performance-monitoring.md#agnost-ai)
     - [Datadog](pages/application-performance-monitoring.md#datadog)

@@ -23,6 +23,7 @@
 - [Simafri](#simafri)
 - [The Vibe Hosting](#the-vibe-hosting)
 - [Vercel](#vercel)
+- [ZepRun](#zeprun)
 
 <!-- /TOC -->
 
@@ -209,4 +210,14 @@
 * *Free tier*: 100GB bandwidth per month, 100GB-Hours serverless function execution, 1000 image optimizations, Unlimited serverless function invocations, 100000 edge function invocations, 6000 build minutes/month, 1 concurrent build, 50 domains per project, 3 projects per git repository, 100 deployments per day, 12 serverless functions written in Node.js, Go, Python and Ruby
 * *Pros*:  Deploy with git, Edge CDN, Preview deployments, Next.js API endpoints are converted to serverless functions automatically. [Also see](static-app-hosting.md#vercel) for static hosting
 * *Limitations*: No uptime SLA on free tier, Free tier does not allow commercial usage, observability is limited, Free tier has limited analytics
+* *Credit card required*: No
+
+## ZepRun
+
+[Pricing page](https://zeprun.dev/pricing/)
+
+* *Free tier*: 1 app with 0.5 vCPU, 512 MB RAM and 2 GB persistent storage, 30 GB of traffic per month, custom domain with HTTPS, PostgreSQL, MySQL or Redis next to the app (shares the same RAM and storage)
+* *Pros*: runs any Dockerfile from GitHub or a ZIP file, any public Docker image, or a ready-made open source app; AI coding agents can deploy through an MCP server; servers are in the EU
+* *Limitations*: the app sleeps after 60 minutes without requests and wakes on the next one, so background jobs do not run while it sleeps; no backups; outbound connections only to websites, APIs and mail providers; meant for non-critical projects
+* *Exceeding the free tier*: CPU, RAM and storage are hard limits; for traffic an email is sent at 80% and 100%, and nothing is charged
 * *Credit card required*: No
