@@ -18,6 +18,7 @@
 - [FXMacroData](#fxmacrodata)
 - [Geocodio](#geocodio)
 - [Ignav](#ignav)
+- [InboxForms](#inboxforms)
 - [Indexed](#indexed)
 - [IndieAPIs](#indieapis)
 - [ipapi.is](#ipapiis)
@@ -204,6 +205,16 @@
 - _Pros_: Self-serve flight prices API supporting one-way, round-trip, multi-city, and open-jaw searches, 31-day cheapest-date fare calendars (1 request covers up to 31 departure dates), IATA airport lookup, direct airline/booking-site checkout links, public OpenAPI spec, and hosted MCP server (`https://ignav.com/mcp`). Failed calls and empty booking-link lookups are not billed.
 - _Limitations_: The 1,000 free requests are one-time per account rather than resetting monthly; returns live fares and checkout handoff links rather than issuing tickets.
 - _Exceeding the free tier_: Requests pause with a `billing_required` error until you add a payment method—no automatic overage charges. Optional pay-as-you-go starts at $2.00 per 1,000 successful requests ($0 monthly minimum, configurable spend cap).
+- _Credit card required_: No
+
+## InboxForms
+
+[Pricing page](https://inboxforms.com/pricing)
+
+- _Free tier_: 300 form submissions/month across the account, unlimited forms and domains (fair use applies), 30 days of submission history. No time limit
+- _Pros_: Works as the `action` of a plain HTML form, so a static site needs no server code or API key. Filtered spam does not count toward the quota, and a redirect to your own thank-you page, captcha support (Turnstile, reCAPTCHA, hCaptcha) and an MCP server are included in the free tier
+- _Limitations_: 1 notification address per form, and InboxForms branding in the emails and on the default thank-you page. File attachments, webhooks and Google Sheets need a paid plan. Data is stored in the United States
+- _Exceeding the free tier_: An email is sent at 80% and 100% of the quota. After that, new submissions are refused and not stored until the next calendar month or an upgrade
 - _Credit card required_: No
 
 ## Indexed

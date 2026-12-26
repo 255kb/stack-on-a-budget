@@ -209,6 +209,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [Health Vietnam](pages/misc.md#health-vietnam)
     - [Hookdeck](pages/misc.md#hookdeck)
     - [Ignav](pages/misc.md#ignav)
+    - [InboxForms](pages/misc.md#inboxforms)
     - [Indexed](pages/misc.md#indexed)
     - [IndieAPIs](pages/misc.md#indieapis)
     - [ipapi.is](pages/misc.md#ipapiis)
