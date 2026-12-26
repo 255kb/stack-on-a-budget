@@ -20,6 +20,7 @@
   - [Render](#render)
   - [Catalyst Slate](#catalyst-slate)
   - [Shipvela](#shipvela)
+  - [Sobolak Hosting](#sobolak-hosting)
   - [Surge](#surge)
   - [Tinyworks](#tinyworks)
   - [Vercel](#vercel)
@@ -174,6 +175,16 @@
 * *Pros*: GitHub repository imports, CLI publishing of prebuilt static files, deployment history and build logs
 * *Limitations*: Hobby supports static websites and React/Vite output; server-rendered Next.js requires a paid plan. CLI uploads are limited to 50 MB and 5,000 files. General backend servers and databases are not provisioned.
 * *Exceeding the free tier*: New publishing is blocked until the monthly allowance resets or the account upgrades; no automatic overage charges
+* *Credit card required*: No
+
+## Sobolak Hosting
+
+[Pricing page](https://sobolak.org) / [Status](https://sobolak.org/status)
+
+* *Free tier*: 1 website, 5 GB storage, HTTPS, a name.sobolak.site address
+* *Pros*: Upload files or a whole folder in the browser; uploaded files are checked for malware and scams; runs on the host's own hardware in North America
+* *Limitations*: Plain HTML websites only, no PHP, databases or WordPress yet; no custom domain on the free plan; one free plan per person; small independent host with no uptime guarantee, so keep your own copy of your files
+* *Exceeding the free tier*: Uploads that don't fit in the 5 GB are refused; nothing is charged
 * *Credit card required*: No
 
 ## Surge
