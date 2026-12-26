@@ -291,6 +291,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [Render](pages/static-app-hosting.md#render)
     - [Catalyst Slate](pages/static-app-hosting.md#catalyst-slate)
     - [Shipvela](pages/static-app-hosting.md#shipvela)
+    - [Sobolak Hosting](pages/static-app-hosting.md#sobolak-hosting)
     - [Surge](pages/static-app-hosting.md#surge)
     - [Tinyworks](pages/static-app-hosting.md#tinyworks)
     - [Vercel](pages/static-app-hosting.md#vercel)
