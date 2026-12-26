@@ -269,6 +269,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [Scanify](pages/security.md#scanify)
     - [Snyk](pages/security.md#snyk)
     - [Trustgate](pages/security.md#trustgate)
+    - [Vetter](pages/security.md#vetter)
     - [Vetto](pages/security.md#vetto)
 - [**Serverless app hosting**](pages/serverless-app-hosting.md)
     - [Catalyst AppSail](pages/serverless-app-hosting.md#catalyst-appsail)  
