@@ -183,7 +183,7 @@
 
 * *Free tier*: 1 website, 5 GB storage, HTTPS, a name.sobolak.site address
 * *Pros*: Upload files or a whole folder in the browser; uploaded files are checked for malware and scams; runs on the host's own hardware in North America
-* *Limitations*: Plain HTML websites only, no PHP, databases or WordPress yet; no custom domain on the free plan; one free plan per person; small independent host with no uptime guarantee, so keep your own copy of your files
+* *Limitations*: Static websites only on the free plan; WordPress and custom domains need a paid plan; one free plan per person; small independent host with no uptime guarantee, so keep your own copy of your files
 * *Exceeding the free tier*: Uploads that don't fit in the 5 GB are refused; nothing is charged
 * *Credit card required*: No
 
