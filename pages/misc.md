@@ -8,6 +8,7 @@
 - [APIVerve](#apiverve)
 - [Argonaut](#argonaut)
 - [Bitpont](#bitpont)
+- [Carbium Quote API](#carbium-quote-api)
 - [Equibles](#equibles)
 - [EU B2B Compliance API](#eu-b2b-compliance-api)
 - [ExchangeRate-API](#exchangerate-api)
@@ -90,6 +91,16 @@
 - _Pros_: Use the server-side JavaScript SDK with TypeScript declarations or connect an agent over MCP. A batch can include up to six public resources.
 - _Limitations_: Each batch item costs one unit. Shared limits of 300 units per minute and 10,000 per 24 hours per server process can run out first. Transactions can incur network and product fees.
 - _Exceeding the free tier_: The API returns HTTP 429. Wait for the delay in `Retry-After` before retrying.
+- _Credit card required_: No
+
+## Carbium Quote API
+
+[Plans and limits](https://carbium.sh/pricing.md) - [Quote API guide](https://carbium.sh/skill/quote.md)
+
+- _Free tier_: Solana token swap quotes and token prices, 10 requests per second and 600 per minute with a free key, or 30 calls per minute per IP address without a key
+- _Pros_: A swap call returns an unsigned transaction for your own wallet to sign. There are SDKs for TypeScript, Python, Rust and Go, a CLI and an MCP server.
+- _Limitations_: Solana mainnet only. A free account has one key, needs the free Quote module added to it, and is for one person or one agent. Free keys on the same network share 20 requests per second. Solana RPC calls, such as sending the signed transaction, are not part of this free tier: they use a one-time credit grant, then a paid plan.
+- _Exceeding the free tier_: The API returns HTTP 429. Wait for the delay in `Retry-After`, or move to a paid quote plan.
 - _Credit card required_: No
 
 ## Equibles
