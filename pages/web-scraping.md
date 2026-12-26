@@ -84,6 +84,16 @@
 * *Exceeding the free tier*: API returns 402 until credits are bought ($4 per 1,000 requests) or the monthly allowance resets. Optional auto top-up.
 * *Credit card required*: No
 
+## Limecrawl
+
+[Limecrawl pricing](https://limecrawl.com/pricing)
+
+* *Free tier*: 100 credits on signup, which never expire. Most calls cost 1 credit. Failed calls aren't charged.
+* *Pros*: One key for public data as JSON from TikTok, Instagram, YouTube, Reddit, X, Facebook, Threads and others: posts, comments, video transcripts, the Meta Ad Library, TikTok Shop and web search. OpenAPI spec and a hosted MCP server.
+* *Limitations*: The free credits are one-time, not monthly. 30 requests per minute and 2 at once. Some calls cost 2 to 4 credits.
+* *Exceeding the free tier*: API returns 402 until a credit pack is bought (from $19).
+* *Credit card required*: No
+
 ## LurkAPI
 
 [LurkAPI pricing](https://lurkapi.com/pricing)
