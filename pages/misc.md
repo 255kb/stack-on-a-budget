@@ -25,6 +25,7 @@
 - [ipapi.is](#ipapiis)
 - [Kite](#kite)
 - [Let's Encrypt](#lets-encrypt)
+- [OddsSocket](#oddssocket)
 - [ostr.io](#ostrio)
 - [PinnFeed](#pinnfeed)
 - [QRMint](#qrmint)
@@ -273,6 +274,15 @@
 - _Free tier_: provide SSL certificates for free
 - _Pros_: free, support for wildcard certificates
 - _Limitations_: certificates are valid for 90 days so automation is strongly recommended
+
+## OddsSocket
+
+[Free plan](https://oddssocket.com/free-odds-api/)
+
+- _Free tier_: REST access to two bookmakers of your choice, up to 100 requests a day, with no card and no time limit
+- _Pros_: current pre-match and live odds across bookmakers in 54 countries, JSON REST with public docs and an OpenAPI file, plus a remote MCP server for AI assistants
+- _Limitations_: the Free plan covers two bookmakers over REST only and does not include WebSocket
+- _Credit card required_: No
 
 ## ostr.io
 
