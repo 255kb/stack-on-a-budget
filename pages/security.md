@@ -7,6 +7,7 @@
 - [Scanify](#scanify)
 - [Snyk](#snyk)
 - [Trustgate](#trustgate)
+- [Vetter](#vetter)
 - [Vetto](#vetto)
 
 <!-- /TOC -->
@@ -57,6 +58,14 @@
 - *Pros*: one API and one credit pool for IP/proxy/VPN/Tor, email, phone and domain checks; every 0-100 score comes with the weighted signals behind it; SDKs for Python, Node and PHP; OpenAPI 3.1 spec
 - *Limitations*: the 1,000 free daily IP checks run at the lowest strictness level only; a phone check with a live HLR lookup costs 5 credits; 1 seat; webhooks and bulk uploads are on paid plans
 - *Exceeding the free tier*: checks stop and the API answers `success: false` with a message until the next 30-day period, unless you bought a credit pack. Nothing is charged automatically.
+- *Credit card required*: No
+
+## Vetter
+[Pricing page](https://vetter.sh/#pricing)
+- *Free tier*: hourly IP blocklists of the 10,000 strongest attacker IPs, a separate list of 5,000 AI-traffic IPs, and an IP lookup. No account needed.
+- *Pros*: built from the publisher's infrastructure and decoy sensors, plain-text and firewall-ready formats, setup guides for 90 firewalls, servers and apps
+- *Limitations*: free lists are capped at 10,000 entries and rebuilt hourly; free for use on your own systems only
+- *Exceeding the free tier*: paid plans give the full list, updated every 15 minutes, from $9/month
 - *Credit card required*: No
 
 ## Vetto
