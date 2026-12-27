@@ -18,6 +18,7 @@
 - [Sematext SPM](#sematext-spm)
 - [SolidPing](#solidping)
 - [Uptime Robot](#uptime-robot)
+- [Upwatchly](#upwatchly)
 - [PingPong](#pingpong)
 - [QuickStatus.dev](#quickstatusdev)
 - [Waitcher](#waitcher)
@@ -158,6 +159,15 @@
 * *Pros*: multiple check supported (HTTP, ping, port...), dashboard with statistics, supports alerts via multiple canals (e-mail, Twitter, Slack, HipChat, push, SMS, web-hook notifications...)
 * *Limitations*: Monitoring location cannot be customized
 
+
+## Upwatchly
+
+[Product page](https://upwatchly.com/) - [Pricing page](https://upwatchly.com/pricing/)
+
+* *Free tier*: 20 monitors, 20 cron healthchecks, one server and one public status page.
+* *Pros*: Check scheduled jobs alongside HTTP and TCP endpoints. MCP access via OAuth is included.
+* *Limitations*: One user, one monitoring region, five-minute minimum check interval and seven days of check history. REST API keys require a paid plan.
+* *Exceeding the free tier*: When a trial ends, resources above the free limits are paused and check intervals may increase. Existing data is retained.
 
 ## OnlineOrNot
 
