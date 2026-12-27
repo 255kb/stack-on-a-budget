@@ -13,6 +13,7 @@
   - [flypod](#flypod)
   - [GitHub Pages](#github-pages)
   - [GitLab Pages](#gitlab-pages)
+  - [Kiwifold](#kiwifold)
   - [Livops](#livops)
   - [Netlify](#netlify)
   - [Pagehaus](#pagehaus)
@@ -113,6 +114,16 @@
 * *Free tier*: Completely free for cloud hosted, self hosted version of Gitlab available
 * *Pros*: Use any static website generator, Custom domains
 * *Limitations*: Only works with GitLab, No automatic HTTPS
+
+## Kiwifold
+
+[Pricing page](https://kiwifold.com/price)
+
+* *Free tier*: 5 projects, 500 MB of storage, custom domains, automatic HTTPS
+* *Pros*: Upload a folder, a ZIP or a single file and get a link, no Git needed; password protection, visitor stats and the last 10 versions are included; no ads or badge
+* *Limitations*: Static files only (no PHP or databases); free links are closed to search engines, a custom domain is not
+* *Exceeding the free tier*: A new project or upload over the limit is refused; live sites stay online; nothing is charged
+* *Credit card required*: No
 
 ## Livops
 
