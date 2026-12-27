@@ -79,6 +79,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [Contentful](pages/content-as-a-service.md#contentful)    
     - [Dummy Image](pages/content-as-a-service.md#dummy-image)
     - [FakeJSON](pages/content-as-a-service.md#fakejson)
+    - [Horrd](pages/content-as-a-service.md#horrd)
     - [Image Charts](pages/content-as-a-service.md#image-charts)
     - [Localizely](pages/content-as-a-service.md#localizely)
     - [Mint Free 3D Models](pages/content-as-a-service.md#mint-free-3d-models)
