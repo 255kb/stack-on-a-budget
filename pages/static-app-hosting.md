@@ -22,6 +22,7 @@
   - [Catalyst Slate](#catalyst-slate)
   - [Shipvela](#shipvela)
   - [Sobolak Hosting](#sobolak-hosting)
+  - [Statpio](#statpio)
   - [Surge](#surge)
   - [Tinyworks](#tinyworks)
   - [Vercel](#vercel)
@@ -196,6 +197,16 @@
 * *Pros*: Upload files or a whole folder in the browser; uploaded files are checked for malware and scams; runs on the host's own hardware in North America
 * *Limitations*: Static websites only on the free plan; WordPress and custom domains need a paid plan; one free plan per person; small independent host with no uptime guarantee, so keep your own copy of your files
 * *Exceeding the free tier*: Uploads that don't fit in the 5 GB are refused; nothing is charged
+* *Credit card required*: No
+
+## Statpio
+
+[Product page](https://statpio.com) / [Pricing](https://statpio.com/pricing)
+
+* *Free tier*: 1 website at yourname.onstatpio.com with HTTPS and no end date, 250 MB storage, 250 contact form messages a month with an inbox and email alerts, visitor stats for the last 30 days, password protection, 5 saved versions
+* *Pros*: Drop a zip, a folder or one HTML file in the browser, or publish from Claude, ChatGPT and Cursor over MCP or with `npx statpio deploy`; contact forms work without code; `_redirects` and `_headers` files are read
+* *Limitations*: Static files only (no server code); custom domains, GitHub deploys and the blog are on paid plans (from $9/month); 25 MB per upload; a small badge on free websites, which search engines don't list
+* *Exceeding the free tier*: Messages over the limit are kept locked for 90 days and open when you upgrade; a second website needs a paid plan; nothing is charged
 * *Credit card required*: No
 
 ## Surge
