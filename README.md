@@ -215,6 +215,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [IndieAPIs](pages/misc.md#indieapis)
     - [ipapi.is](pages/misc.md#ipapiis)
     - [Let's Encrypt](pages/misc.md#lets-encrypt)
+    - [OddsSocket](pages/misc.md#oddssocket)
     - [ostr.io](pages/misc.md#ostrio)
     - [PinnFeed](pages/misc.md#pinnfeed)
     - [QRMint](pages/misc.md#qrmint)
