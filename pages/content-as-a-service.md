@@ -5,6 +5,7 @@
 - [Contentful](#contentful)
 - [Dummy Image](#dummy-image)
 - [FakeJSON](#fakejson)
+- [Horrd](#horrd)
 - [Image Charts](#image-charts)
 - [Localizely](#localizely)
 - [Mint Free 3D Models](#mint-free-3d-models)
@@ -41,6 +42,16 @@
 * *Pros*: Most of field types available in free tier. Can be used with JS
 	library.
 * *Limitations*: Limited number of daily requests
+
+## Horrd
+
+[Model directory](https://horrd.com/models/)
+
+* *Free tier*: CC0 3D models in GLB format with editable Blender sources. The JSON catalog and previews are free to browse without an API key.
+* *Pros*: Filter the JSON catalog by physical dimensions, triangle count and file size before downloading a model.
+* *Limitations*: Individual model and source downloads share a daily allowance of 100 files per public IP address.
+* *Exceeding the free tier*: Further individual downloads return HTTP 429 until the allowance resets at midnight UTC.
+* *Credit card required*: No
 
 ## Image Charts
 
