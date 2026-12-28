@@ -104,6 +104,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [TeamCity](pages/continuous-integration-delivery.md#teamcity)
     - [Travis CI (Org)](pages/continuous-integration-delivery.md#travis-ci-org)
     - [Visual Studio Team Services](pages/continuous-integration-delivery.md#visual-studio-team-services)
+    - [Zipline](pages/continuous-integration-delivery.md#zipline)
 - [**Database hosting**](pages/database-hosting.md)
     - [Aiven MySQL/PostgreSQL/Redis](pages/database-hosting.md#aiven)
     - [AWS DynamoDB](pages/database-hosting.md#aws-dynamodb)

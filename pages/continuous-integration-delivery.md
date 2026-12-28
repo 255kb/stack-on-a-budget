@@ -15,6 +15,7 @@
 - [TeamCity](#teamcity)
 - [Travis CI (Org)](#travis-ci-org)
 - [Visual Studio Team Services](#visual-studio-team-services)
+- [Zipline](#zipline)
 
 <!-- /TOC -->
 
@@ -114,3 +115,13 @@
 * *Free tier*: Unlimited projects, 4 hosted build hours/month, Unlimited build hours for a single instance of the [self-hosted build agent](https://github.com/Microsoft/vsts-agent)
 * *Pros*: Provides Windows and Linux (preview) hosted build machines, Integrates with many tools/platforms (.NET, Node.js, iOS, Docker) and services (Azure, Google Play) via an [ecosystem](https://marketplace.visualstudio.com/vsts) of free extensions
 * *Limitations*: Can only run a single build or release concurrently, with a maximum duration of 30 minutes/run
+
+## Zipline
+
+[Pricing page](https://zipline.fast/pricing)
+
+* *Free tier*: 12,000 vCPU-minutes/month on any runner size (6,000 minutes on 2 vCPU), 500 GiB of Actions cache
+* *Pros*: Runs existing GitHub Actions workflows after changing the `runs-on` line, runners up to 64 vCPU, a new virtual machine for each job, usage counted by the millisecond
+* *Limitations*: Can only be used with GitHub Actions, Linux x86-64 runners only (no macOS, Windows or Arm)
+* *Exceeding the free tier*: New jobs wait until a credit card is added, then $0.001 per vCPU-minute
+* *Credit card required*: No
