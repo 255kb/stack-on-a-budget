@@ -8,6 +8,7 @@
 - [exit1.dev](#exit1dev)
 - [Google Stackdriver](#google-stackdriver)
 - [Healthchecks.io](#healthchecksio)
+- [Hollowbeat](#hollowbeat)
 - [Honeybadger.io](#honeybadgerio)
 - [Keptick](#keptick)
 - [Librato](#librato)
@@ -81,6 +82,16 @@
 * *Free tier*: monitor up to 20 jobs, invite two team members.
 * *Pros*: Monitor cron jobs, background services, scheduled tasks. API access, many integrations, open-source (can be self-hosted).
 * *Limitations*: no SMS notifications for the free tier, no SSO login options
+
+## Hollowbeat
+
+[Product page](https://hollowbeat.com) - [Pricing page](https://hollowbeat.com/pricing)
+
+* *Free tier*: 3 watches for cron jobs and scheduled workflows (n8n, Make, Zapier). Email alerts for missed runs and reported failures, with a recovery note when the job runs normally again. Setup snippets for n8n, Make, Zapier, cron, Python and Node.
+* *Pros*: Each watch gets a unique URL that the job calls (GET or POST) when it finishes. One alert per incident, then one recovery note. New accounts get Pro free for 14 days without a card.
+* *Limitations*: Outcome checks (low count, empty output, missing keyword or field, non-success status) and Slack, Telegram and webhook alerts are not included on the free plan.
+* *Exceeding the free tier*: After the 14-day Pro trial, the account moves to Free without being charged. The oldest 3 active watches stay monitored and any others are paused, not deleted. More than 3 watches needs a paid plan (Pro is $19/month).
+* *Credit card required*: No.
 
 ## Honeybadger.io
 
