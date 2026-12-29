@@ -10,6 +10,7 @@
 - [Hermesforge](#hermesforge)
 - [Keenable](#keenable)
 - [LurkAPI](#lurkapi)
+- [PageFacet](#pagefacet)
 - [PageShot](#pageshot)
 - [Scraper API](#scraper-api)
 - [SearchApi](#searchapi)
@@ -102,6 +103,16 @@
 * *Pros*: One GET request returns JSON from public pages on 16 platforms: TikTok, Instagram, YouTube, Reddit, X, LinkedIn and others, the Meta, Google, TikTok and LinkedIn ad libraries, and any web page as HTML, markdown or text. OpenAPI 3.1 spec and an MCP server. Invalid requests, rate-limited calls and 5xx errors aren't charged.
 * *Limitations*: 50 requests per 10 seconds per account. Web page scraping costs 1 to 24 credits depending on what it takes to get past the site's bot checks.
 * *Exceeding the free tier*: API returns 402 until the next daily top-up or a purchased credit pack.
+* *Credit card required*: No
+
+## PageFacet
+
+[PageFacet pricing](https://pagefacet.dev/pricing)
+
+* *Free tier*: One-time $0.30 non-expiring credit balance (3,000 credits: 600 Reader Markdown or site checks, 100 single screenshots, or 60 dual PC+H5 screenshots), plus five no-signup cached web tools at [pagefacet.dev/tools](https://pagefacet.dev/tools).
+* *Pros*: Returns desktop (1440x900) and mobile (390x844) screenshots, clean Markdown, Open Graph metadata, ComputedDesign tokens, and DNS/TLS verdicts in one request. Zero charge on all business failures and eligible 24-hour shared public cache hits, per-request `cost_budget` / `max_credits` hard caps, OpenAPI 3.1 spec, and Hosted Streamable HTTP MCP server.
+* *Limitations*: Free trial credits are one-time and run at 1 concurrent request / 10 RPM; public web pages only.
+* *Exceeding the free tier*: Requests return HTTP 402 until non-expiring wallet packs are added ($10 / $25 / $50 / $150 at $1.00 = 10,000 credits, 0% bonus).
 * *Credit card required*: No
 
 ## PageShot
