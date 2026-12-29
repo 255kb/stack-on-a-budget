@@ -17,6 +17,7 @@
 - [Social Fetch](#social-fetch)
 - [SocialScrape](#socialscrape)
 - [SocialTap](#socialtap)
+- [UpvotePulse](#upvotepulse)
 - [PhantomJsCloud](#phantomjscloud)
 
 <!-- /TOC -->
@@ -175,4 +176,14 @@
 * *Pros*: One API key and one JSON schema for public profiles, posts, comments, transcripts, search results and ad libraries from TikTok, Instagram, YouTube, X, Reddit, LinkedIn and other platforms. Takes a link as people share it, a handle or a search query. Python, TypeScript and Go SDKs, an OpenAPI file and a hosted MCP server.
 * *Limitations*: The signup credits are one-time, not monthly. Some endpoints cost more than 1 credit; each endpoint's page lists its price. Accounts that have never paid have a lower requests-per-second ceiling.
 * *Exceeding the free tier*: API returns 402 insufficient_credits until credits are bought (credit packs or a monthly plan). Without a key, requests return 401 once the day's requests are used.
+* *Credit card required*: No
+
+## UpvotePulse
+
+[Product page](https://upvotepulse.com/) - [Pricing page](https://upvotepulse.com/pricing/)
+
+* *Free tier*: 12,500 credits per UTC month (50 requests per month, `limit <= 25`), recurring monthly reset with no card required. Failed requests (`4xx`/`5xx`/`202`/`stale`) and verified empty results cost 0 credits.
+* *Pros*: Read-only public Reddit data over REST API and a 7-tool hosted Streamable HTTP MCP server (`https://upvotepulse.com/mcp`) covering subreddit posts, nested comment trees, search, and author snapshots. Includes official Go, Python, and TypeScript SDKs, an OpenAPI 3.1 spec, an n8n community node, and optional accountless `x402` Base Mainnet USDC payments on the 6 REST GET endpoints. Unaffiliated with Reddit, Inc.
+* *Limitations*: Free tier is cache-first at 1 request/second and 1 concurrent request, with `limit <= 25`. Private Atom 1.0 feeds and Managed Monitors (Slack, Discord, Telegram, HMAC-SHA256 webhooks) require a paid monitor plan starting at $19/month.
+* *Exceeding the free tier*: Requests pause with HTTP 402 until the next UTC month reset or until non-expiring credit packs are added (starting at $10).
 * *Credit card required*: No
