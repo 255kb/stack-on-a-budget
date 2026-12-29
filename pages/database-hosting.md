@@ -172,9 +172,9 @@
 
 [Pricing page](https://www.prisma.io/pricing)
 
-* *Free tier*: 1.01 GB storage, 200k operations per month, 50 databases.
-* *Pros*: Managed PostgreSQL 17 on unikernels and bare metal, with zero cold starts and a built-in connection pool. Works with any Postgres client or ORM. Unlimited data transfer.
-* *Limitations*: No backups or point-in-time recovery on the free plan.
+* *Free tier*: 2 GB storage, 200k operations per month, 50 databases.
+* *Pros*: Managed PostgreSQL 17 on unikernels and bare metal, with zero cold starts and a built-in connection pool. Works with any Postgres client or ORM. Unlimited data transfer. `npx create-db` creates a database without an account; it is deleted after 72 hours unless you claim it with a free account.
+* *Limitations*: No daily backups on the free plan. Point-in-time recovery covers the last 12 hours.
 * *Credit card required*: No
 
 ## Railway
