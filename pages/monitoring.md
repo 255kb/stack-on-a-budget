@@ -87,10 +87,10 @@
 
 [Product page](https://hollowbeat.com) - [Pricing page](https://hollowbeat.com/pricing)
 
-* *Free tier*: 3 watches for cron jobs and scheduled workflows (n8n, Make, Zapier). Email alerts for missed runs and reported failures, with a recovery note when the job runs normally again. Setup snippets for n8n, Make, Zapier, cron, Python and Node.
+* *Free tier*: 10 watches for cron jobs and scheduled workflows (n8n, Make, Zapier). Email and Slack alerts for missed runs and reported failures, an empty-run check on 1 watch, with a recovery note when the job runs normally again. Setup snippets for n8n, Make, Zapier, cron, Python and Node.
 * *Pros*: Each watch gets a unique URL that the job calls (GET or POST) when it finishes. One alert per incident, then one recovery note. New accounts get Pro free for 14 days without a card.
-* *Limitations*: Outcome checks (low count, empty output, missing keyword or field, non-success status) and Slack, Telegram and webhook alerts are not included on the free plan.
-* *Exceeding the free tier*: After the 14-day Pro trial, the account moves to Free without being charged. The oldest 3 active watches stay monitored and any others are paused, not deleted. More than 3 watches needs a paid plan (Pro is $19/month).
+* *Limitations*: Free includes the empty-run check on 1 watch. Other outcome checks (low count, missing keyword or field, non-success status) and Telegram and webhook alerts require a paid plan.
+* *Exceeding the free tier*: After the 14-day Pro trial, the account moves to Free without being charged. The oldest 10 active watches stay monitored and any others are paused, not deleted. More than 10 watches needs a paid plan (Pro is $19/month).
 * *Credit card required*: No.
 
 ## Honeybadger.io
