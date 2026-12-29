@@ -11,6 +11,7 @@
   - [deed.page](#deedpage)
   - [Firebase hosting](#firebase-hosting)
   - [flypod](#flypod)
+  - [GeminiLaunch](#geminilaunch)
   - [GitHub Pages](#github-pages)
   - [GitLab Pages](#gitlab-pages)
   - [Kiwifold](#kiwifold)
@@ -99,6 +100,16 @@
 * *Limitations*: Static files only (no server-side code, database or build step), 10 MB and 200 files per deploy, a site deployed without an account expires after 14 days, a free account keeps a site for 6 months after its last deploy, custom domains and password protection are paid
 * *Exceeding the free tier*: New deploys are refused with an error (`quota_exceeded`) until the monthly reset and existing sites stay online; a site past its daily request cap shows a notice until midnight UTC; nothing is charged automatically
 * *Credit card required*: No (no account needed to deploy)
+
+## GeminiLaunch
+
+[Pricing page](https://www.geminilaunch.com/pricing)
+
+* *Free tier*: 3 static sites, 5 MB per site, automatic HTTPS on a GeminiLaunch subdomain, 20 publishes a day from AI assistants over MCP
+* *Pros*: Paste HTML or a single React file, or upload a folder or a ZIP; no Git or CLI needed
+* *Limitations*: Static files only (no server code or database); a small badge on free sites; free sites can be edited only in the first 30 minutes after publishing; custom domains, password protection and analytics are paid
+* *Exceeding the free tier*: A new site or an upload over 5 MB is refused; live sites stay online; nothing is charged
+* *Credit card required*: No
 
 ## GitHub Pages
 

@@ -289,6 +289,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [deed.page](pages/static-app-hosting.md#deedpage)
     - [Firebase hosting](pages/static-app-hosting.md#firebase-hosting)
     - [flypod](pages/static-app-hosting.md#flypod)
+    - [GeminiLaunch](pages/static-app-hosting.md#geminilaunch)
     - [GitHub Pages](pages/static-app-hosting.md#github-pages)
     - [GitLab Pages](pages/static-app-hosting.md#gitlab-pages)
     - [Kiwifold](pages/static-app-hosting.md#kiwifold)
