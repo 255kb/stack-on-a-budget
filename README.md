@@ -237,6 +237,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [Visual Studio Mobile Center](pages/mobile-analytics.md#visual-studio-mobile-center)
 - [**Monitoring**](pages/monitoring.md)
     - [12happy](pages/monitoring.md#12happy)
+    - [Beamfar](pages/monitoring.md#beamfar)
     - [DMARCmetric](pages/monitoring.md#dmarcmetric)
     - [exit1.dev](pages/monitoring.md#exit1dev)
     - [Google Stackdriver](pages/monitoring.md#google-stackdriver)

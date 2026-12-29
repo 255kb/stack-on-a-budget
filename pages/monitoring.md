@@ -3,6 +3,7 @@
 <!-- TOC depthFrom:2 -->
 
 - [12happy](#12happy)
+- [Beamfar](#beamfar)
 - [DMARCmetric](#dmarcmetric)
 - [exit1.dev](#exit1dev)
 - [Google Stackdriver](#google-stackdriver)
@@ -34,6 +35,16 @@
 * *Pros*: By default, a failed check is re-checked from a second location before anyone is alerted. Public REST API and an open-source MCP server (works on the free plan). Free tools (website down checker, DNS propagation checker) without an account.
 * *Limitations*: 5-minute check interval, 1 user, up to 10 alert channels, the status page uses a 12happy address and branding. SMS, webhooks, heartbeat (cron) monitors and maintenance windows are on paid plans.
 * *Exceeding the free tier*: Adding monitors beyond 50 is refused until you upgrade.
+* *Credit card required*: No.
+
+## Beamfar
+
+[Product page](https://beamfar.com/features) - [Pricing page](https://beamfar.com/pricing)
+
+* *Free tier*: 1 website (its page, SSL certificate and DNS records) checked every 5 minutes from two regions in the EU, alerts by email and push notification, 1 public status page, 1 month of history, read-only REST API and MCP server (3,000 requests a month). No end date.
+* *Pros*: An incident shows what changed just before it, for example a DNS record, the SSL certificate or a redirect. An outage has to be seen from more than one region before an alert is sent (or by one region several times, if no other can check). 30 free checks on the website work without an account.
+* *Limitations*: One website and one user. Slack, webhook and other alert channels, checks of cron jobs and the daily security scan are on paid plans.
+* *Exceeding the free tier*: A second website needs a paid plan. API requests above the limit get HTTP 429 until the next month.
 * *Credit card required*: No.
 
 ## DMARCmetric
