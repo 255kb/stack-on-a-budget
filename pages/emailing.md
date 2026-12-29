@@ -8,6 +8,7 @@
 - [Emaillabs](#emaillabs)
 - [FairValid](#fairvalid)
 - [InboxShield](#inboxshield)
+- [Mailway](#mailway)
 - [Parsio Email Parser](#parsio-email-parser)
 - [Postmark](#postmark)
 - [Resend](#resend)
@@ -70,6 +71,16 @@
 - *Pros*: Instant 6-phase DNS verification in under 3 seconds without DNS delegation, CNAME lock-in, or mailbox OAuth access; catches RFC 7208 `>10` SPF PermErrors and Google/Yahoo bulk-sender compliance gaps before campaigns hit spam.
 - *Limitations*: On-demand DNS diagnostic and remediation workbench (does not operate a hosted 24/7 inbound DMARC XML report mailbox). Unmasked domain-tailored copy-paste DNS fix records for 5 registrars, 50-domain batch CSV scanning, and printable A4 PDF reports require a one-time paid pass.
 - *Exceeding the free tier*: Single-domain live diagnostics, SPF flattening, and CLI checks remain free; unlocking copy-paste remediation records and batch CSV export is a one-time fee (no recurring subscription).
+- *Credit card required*: No
+
+## Mailway
+
+[Pricing page](https://mailway.net/pricing)
+
+- *Free tier*: 1,000 emails/month (max 100/day), 250 MB/month, 1 project, 1 sender domain, emails kept for 30 days
+- *Pros*: you can look up a recipient and open the exact email your app sent, attachments included. Works over SMTP or an HTTP API, and there's a sandbox for test emails
+- *Limitations*: it sends through your own email provider (SendGrid, Amazon SES, Postmark...) or SMTP server, so you need an account there. 1 provider on the free plan
+- *Exceeding the free tier*: sending returns an error until the daily or monthly limit resets, no overage billing
 - *Credit card required*: No
 
 ## Parsio Email Parser

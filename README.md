@@ -155,6 +155,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [InboxShield](pages/emailing.md#inboxshield)
     - [Mailazy](pages/emailing.md#mailazy)
     - [Mailtrap](pages/emailing.md#mailtrap)
+    - [Mailway](pages/emailing.md#mailway)
     - [Parsio Email Parser](pages/emailing.md#parsio-email-parser)
     - [Postmark](pages/emailing.md#postmark)
     - [Resend](pages/emailing.md#resend)
