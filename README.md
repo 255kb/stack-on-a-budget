@@ -244,6 +244,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [exit1.dev](pages/monitoring.md#exit1dev)
     - [Google Stackdriver](pages/monitoring.md#google-stackdriver)
     - [Healthchecks.io](pages/monitoring.md#healthchecksio)
+    - [Heartbell](pages/monitoring.md#heartbell)
     - [Hollowbeat](pages/monitoring.md#hollowbeat)
     - [Honeybadger.io](pages/monitoring.md#honeybadgerio)
     - [Keptick](pages/monitoring.md#keptick)
