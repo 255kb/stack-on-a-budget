@@ -13,6 +13,7 @@
 - [Google Compute Engine](#google-compute-engine)
 - [IBM Cloud](#ibm-cloud)
 - [Koyeb](#koyeb)
+- [MoorHost](#moorhost)
 - [Netlify](#netlify)
 - [OpenShift](#openshift)
 - [Oracle](#oracle)
@@ -120,6 +121,16 @@
 * *Free tier*: 2 nano services, 1vCPU per service, 256MB of RAM per service, 2.5GB SSD per service, 100GB outbound bandwidth (unlimited inbound)
 * *Pros*:  Native autoscaling, Intuitive web interface and CLI, Deploy with Git, Edge CDN, Cron background tasks, Good observability, Supports containers
 * *Limitations*: Custom domains not supported yet, Websockets not supported yet, No uptime SLA on free tier.
+
+## MoorHost
+
+[Pricing page](https://moorhost.com/pricing)
+
+* *Free tier*: $5 of usage per month ($10 in each of the first two months), 2 projects with 5 services each (web services, workers, PostgreSQL, Redis-compatible store, buckets), up to 1 vCPU and 512MB of RAM per service, 1GB disk, 2 custom domains per web service
+* *Pros*: Deploy with Git, a Docker image or a ZIP file, Automatic HTTPS, Databases run next to the app on a private network, Can be managed from an AI assistant through an MCP server
+* *Limitations*: Web services sleep after 15 minutes without traffic, One region (Frankfurt)
+* *Exceeding the free tier*: projects are paused with their data kept, and start again when the next month begins
+* *Credit card required*: No
 
 ## Netlify
 
