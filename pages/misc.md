@@ -26,6 +26,7 @@
 - [Kite](#kite)
 - [Let's Encrypt](#lets-encrypt)
 - [OddsSocket](#oddssocket)
+- [OPUAS](#opuas)
 - [ostr.io](#ostrio)
 - [PinnFeed](#pinnfeed)
 - [QRMint](#qrmint)
@@ -282,6 +283,16 @@
 - _Free tier_: REST access to two bookmakers of your choice, up to 100 requests a day, with no card and no time limit
 - _Pros_: current pre-match and live odds across bookmakers in 54 countries, JSON REST with public docs and an OpenAPI file, plus a remote MCP server for AI assistants
 - _Limitations_: the Free plan covers two bookmakers over REST only and does not include WebSocket
+- _Credit card required_: No
+
+## OPUAS
+
+[Football data API](https://opuas.kaimoweb.cloud?utm_source=github_stack_on_a_budget)
+
+- _Free tier_: 1,000 API requests per day, no credit card; sample match and capabilities endpoints work with no key
+- _Pros_: Live win-probability curves, shot-level xG with coordinates, pass networks and event timelines via REST and an open-source MCP server (`pip install opuas-mcp`, MIT)
+- _Limitations_: Narrow coverage (about 10 competitions) and match data only - no odds/betting data; paid plans start at $29/month
+- _Exceeding the free tier_: API returns an error once the daily quota is used up; no automatic charges
 - _Credit card required_: No
 
 ## ostr.io
