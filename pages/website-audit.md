@@ -10,6 +10,7 @@
 - [RatedWithAI](#ratedwithai)
 - [Site Access Check](#site-access-check)
 - [SearchVitals](#searchvitals)
+- [TagZ](#tagz)
 - [Vaneform](#vaneform)
 - [VibeShield](#vibeshield)
 - [WebsiteReady](#websiteready)
@@ -88,6 +89,16 @@
 * *Free tier*: Free diagnostics for Core Web Vitals (INP, LCP, CLS), robots.txt AI crawler access validator, llms.txt generator, and 5 continuous HTTP uptime monitoring checks (10-minute frequency). No account or credit card required for online diagnostic tools.
 * *Pros*: Real-time field/lab performance diagnostics, simulated crawlers for AI bots (GPTBot, ClaudeBot, Perplexity), and instant actionable fix guidance.
 * *Limitations*: Free uptime monitoring checks are limited to 5 endpoints at 10-minute intervals. 1-minute check frequencies and advanced alert channels require a paid subscription.
+* *Credit card required*: No
+
+## TagZ
+
+[Pricing page](https://tagz.site/pricing)
+
+* *Free tier*: On-demand scan of any public website that reports which tracking tags fire (Google Analytics 4, Google Tag Manager, Google Ads, Meta Pixel and others), before and after the cookie banner is accepted. No signup and no card.
+* *Pros*: Needs only the site address: no snippet to install and no access to the analytics accounts. Opens the page in a real browser, so consent-gated tags are checked too.
+* *Limitations*: Free scans run only when you start one. Scheduled checks every 6 hours and email alerts when a tag stops are paid.
+* *Exceeding the free tier*: Monitoring is a paid plan, from $9.95/month for one website.
 * *Credit card required*: No
 
 ## Vaneform
