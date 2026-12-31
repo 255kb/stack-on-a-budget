@@ -4,6 +4,7 @@
 
 - [A7s Analytics (A7s.ai)](#a7s-analytics-a7sai)
 - [AllRatesToday](#allratestoday)
+- [Amazon VAT Auditor](#amazon-vat-auditor)
 - [AnyHook](#anyhook)
 - [APIVerve](#apiverve)
 - [Argonaut](#argonaut)
@@ -55,6 +56,16 @@
 - _Pros_: CORS is enabled, so a static site can call it directly. Every response carries the date of the table. The latest tables of most covered central banks are available the same way
 - _Limitations_: Updated once per working day, no real-time rates. A visible link back is required where the rates are shown on a public page. The separate free API key plan (real-time rates, 160+ currencies) is for non-commercial use only
 - _Exceeding the free tier_: The documented limit is 1 request a minute per IP address, with a `429` and a `Retry-After` header above it. The table changes once a day, so responses can be cached for hours
+- _Credit card required_: No
+
+## Amazon VAT Auditor
+
+[Product & pricing page](https://amazon-vat.metamirror.club/) - [Chrome Web Store](https://chromewebstore.google.com/detail/ligpmhcimochonjakjcbgohdoojckjgg) - [GitHub Release (v1.1.4)](https://github.com/ldc861117/amazon-vat-auditor-site/releases/tag/v1.1.4)
+
+- _Free tier_: Unlimited offline browser preflight audit of EU/UK Amazon VAT Transaction Reports (AVTR) in local browser memory with zero-upload privacy, plus 105 open-source EU/UK VAT & customs compliance CLI audit kits in the v1.1.4 GitHub Release.
+- _Pros_: 100% client-side execution (no seller data or API keys leave the browser), catches OSS/IOSS/FBA stock-transfer/UK-NI Windsor Lane discrepancies and negative-VAT invoice gaps before filing, and works offline without an account.
+- _Limitations_: Automated PDF/CSV accountant-ready reconciliation exports and bulk multi-marketplace batch packs require the paid Pro tier.
+- _Exceeding the free tier_: Free local preflight checks remain available indefinitely with no usage cutoff; upgrading to a paid license unlocks one-click export packs.
 - _Credit card required_: No
 
 ## AnyHook
