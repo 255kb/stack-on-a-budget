@@ -73,11 +73,12 @@
 
 ## Fly
 
-[Pricing page](https://fly.io/docs/about/pricing/)
+[Pricing page](https://fly.io/pricing)
 
-* *Free tier*: 2340 shared CPU hours per month, 160GB outbound bandwidth per month (unlimited inbound), Unlimited IPv6 and 1 IPv4 Anycast IPs per active app, 10 active certificates per app
-* *Limitations*: No uptime SLA, No web app (access through CLI only)
-* *Credit card required*: [Yes](https://fly.io/docs/about/credit-cards/)
+* *Free tier*: $5 of usage per month, up to 3 Machines and 3 Sprites, shared IPv4 and unlimited Anycast IPv6 for every app
+* *Limitations*: 1 user, community support only, no partner databases or extensions
+* *Exceeding the free tier*: apps keep running and the account moves to the usage-billed Developer plan. An email is sent when $1 or less is left
+* *Credit card required*: Yes
 
 ## GearHost
 
