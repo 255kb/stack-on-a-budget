@@ -2,6 +2,7 @@
 
 <!-- TOC depthFrom:2 -->
 
+- [DomainKits NRD Lookup Table](#domainkits-nrd-lookup-table)
 - [IPASIS](#ipasis)
 - [NetAPI](#netapi)
 - [Scanify](#scanify)
@@ -11,6 +12,16 @@
 - [Vetto](#vetto)
 
 <!-- /TOC -->
+
+## DomainKits NRD Lookup Table
+
+[Download page](https://domainkits.com/download/nrd-lookup-table)
+
+- *Free tier*: hourly binary lookup files covering domains registered in the last 7, 30, or 60 days across nearly 1,400 TLDs (up to 30 downloads per IP per day, CC BY 4.0), no account or API key
+- *Pros*: 100% offline local checks with zero query leakage (30-day file holds 17.5M domains in 21 MB, runs inside 128 MB RAM); includes open Python and Go readers plus a Pi-hole v6 example
+- *Limitations*: answers yes/no newly-registered checks only and does not list the domains (attribution required under CC BY 4.0)
+- *Exceeding the free tier*: downloads past 30 per IP per day are rate-limited until the next day; nothing is charged and no account is required
+- *Credit card required*: No
 
 ## IPASIS
 
