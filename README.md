@@ -209,6 +209,7 @@ The goal is to have enough details about each free tier so developers can choose
     - [Free LLM API Hub](pages/misc.md#free-llm-api-hub)
     - [FTL](pages/misc.md#ftl)
     - [FXMacroData](pages/misc.md#fxmacrodata)
+    - [GeckoProxies IP API](pages/misc.md#geckoproxies-ip-api)
     - [Geocodio](pages/misc.md#geocodio)
     - [Health Vietnam](pages/misc.md#health-vietnam)
     - [Hookdeck](pages/misc.md#hookdeck)
