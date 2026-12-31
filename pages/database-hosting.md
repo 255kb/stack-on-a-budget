@@ -11,6 +11,7 @@
 - [ElephantSQL](#elephantsql)
 - [Fauna](#fauna)
 - [Firebase database](#firebase-database)
+- [Fly Postgres](#fly-postgres)
 - [Google Cloud Datastore](#google-cloud-datastore)
 - [InfluxDB Cloud](#influxdb-cloud)
 - [Layerbase](#layerbase)
@@ -99,6 +100,16 @@
 * *Free tier*: 1GB storage, 10GB/month transfer, 100 simultaneous connections
 * *Pros*: really fast can be used for real time pub/sub, libraries for multiple platforms, designed to be used directly from frontend (with security rules), integrates with Firebase Authentication
 * *Limitations*: no backups, limited queries, complicated security rules (read the manual!)
+
+## Fly Postgres
+
+[Pricing page](https://fly.io/pricing)
+
+* *Free tier*: $5 of usage per month, enough for one Developer Managed Postgres database ($4/month, shared CPU, 256 MB RAM, starts at 1 GB storage)
+* *Pros*: primary and standby replica, daily backups, runs next to your app on the same private network. [Also see](app-hosting.md#fly) for app hosting.
+* *Limitations*: 5 GB storage max, 20 connections, no connection pooling or point-in-time recovery. Pauses when idle and the first connection takes around 10 to 25 seconds
+* *Exceeding the free tier*: the database keeps running and the account moves to the usage-billed Developer plan. An email is sent when $1 or less is left
+* *Credit card required*: Yes
 
 ## Google Cloud Datastore
 
