@@ -8,6 +8,7 @@
 - [exit1.dev](#exit1dev)
 - [Google Stackdriver](#google-stackdriver)
 - [Healthchecks.io](#healthchecksio)
+- [Heartbell](#heartbell)
 - [Hollowbeat](#hollowbeat)
 - [Honeybadger.io](#honeybadgerio)
 - [Keptick](#keptick)
@@ -82,6 +83,16 @@
 * *Free tier*: monitor up to 20 jobs, invite two team members.
 * *Pros*: Monitor cron jobs, background services, scheduled tasks. API access, many integrations, open-source (can be self-hosted).
 * *Limitations*: no SMS notifications for the free tier, no SSO login options
+
+## Heartbell
+
+[Product page](https://heartbell.dev/?ref=stack-on-a-budget) - [Limits](https://heartbell.dev/AGENTS.md)
+
+* *Free tier*: without signup, 10 heartbeat checks, 10 timers and 500 webhooks/day; after claiming the account (free), 20 checks, 20 timers with cron schedules and 1,000 webhooks/day kept 7 days.
+* *Pros*: The first API or MCP call creates the account and returns a token, no signup form. Ping URLs are Healthchecks.io-compatible (`/start`, `/fail`, exit code), so existing cron and backup hooks work by changing the base URL. Alerts by Telegram, email or web push. Also has a webhook inbox and a "wait for a human approval" call for scripts and AI agents.
+* *Limitations*: Unclaimed accounts are deleted after 14 days (extended while in use with an alert channel on). No SMS or Slack alerts. No SLA.
+* *Exceeding the free tier*: API returns 402 `limit_reached`. Paid plans are not on sale yet.
+* *Credit card required*: No.
 
 ## Hollowbeat
 
