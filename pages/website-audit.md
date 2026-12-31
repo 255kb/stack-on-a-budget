@@ -10,6 +10,7 @@
 - [RatedWithAI](#ratedwithai)
 - [Site Access Check](#site-access-check)
 - [SearchVitals](#searchvitals)
+- [Sumlator](#sumlator)
 - [TagZ](#tagz)
 - [Vaneform](#vaneform)
 - [VibeShield](#vibeshield)
@@ -89,6 +90,16 @@
 * *Free tier*: Free diagnostics for Core Web Vitals (INP, LCP, CLS), robots.txt AI crawler access validator, llms.txt generator, and 5 continuous HTTP uptime monitoring checks (10-minute frequency). No account or credit card required for online diagnostic tools.
 * *Pros*: Real-time field/lab performance diagnostics, simulated crawlers for AI bots (GPTBot, ClaudeBot, Perplexity), and instant actionable fix guidance.
 * *Limitations*: Free uptime monitoring checks are limited to 5 endpoints at 10-minute intervals. 1-minute check frequencies and advanced alert channels require a paid subscription.
+* *Credit card required*: No
+
+## Sumlator
+
+[Product page](https://sumlator.com/developers)
+
+* *Free tier*: 100% free website and domain audit platform covering HTTP security headers (`A+` to `F`), TLS/HTTPS hygiene, SPF/DMARC/DNSSEC checks, detected technology stacks, `/llms.txt` AI-crawler readiness, and Common Crawl backlinks across 6.6M+ crawled websites and 19.39M+ ranked domains. Includes a zero-auth CORS JSON API, MIT CLI (`npx -y sumlator-cli` / Homebrew / Scoop), GitHub Action (`sumlator/sumlator-security-audit@v2`), and 20-tool remote MCP server (`https://sumlator.com/mcp`).
+* *Pros*: Instant lookups with no account signup or API key required, plus embeddable SVG scorecards and 20 downloadable CC BY 4.0 Parquet/CSV benchmark datasets.
+* *Limitations*: Passive external inspection only (does not run authenticated browser scans or intrusive vulnerability testing); public API endpoints enforce fair-use per-IP rate limits.
+* *Exceeding the free tier*: Requests above the fair-use burst limit return HTTP 429 with retry headers; there are no paid tiers or paywalls.
 * *Credit card required*: No
 
 ## TagZ
