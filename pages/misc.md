@@ -182,6 +182,16 @@
 - _Exceeding the free tier_: Routes outside the free set return `401 api_key_required` with a subscribe link; a trial or paid key unlocks them
 - _Credit card required_: No
 
+## GeckoProxies IP API
+
+[Tool page](https://geckoproxies.com/tools/what-is-my-ip)
+
+- _Free tier_: `https://geckoproxies.com/api/ip` returns the caller's IP address, IP version and country as JSON, or only the IP with `?format=text`, without a key or account
+- _Pros_: Shows which address a server, container or CI job goes out from, for example behind a proxy or a NAT
+- _Limitations_: 120 requests a minute per IP address. Only looks up the caller's own address. No CORS headers, so call it from a server and not from a web page
+- _Exceeding the free tier_: The API returns `429` with a `Retry-After` header
+- _Credit card required_: No
+
 ## Geocodio
 
 [Home page](https://www.geocod.io)
