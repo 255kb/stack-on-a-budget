@@ -272,6 +272,7 @@ The goal is to have enough details about each free tier so developers can choose
 - [**Searching**](pages/searching.md)
     - [Algolia](pages/searching.md#algolia)
 - [**Security**](pages/security.md)
+    - [DomainKits NRD Lookup Table](pages/security.md#domainkits-nrd-lookup-table)
     - [IPASIS](pages/security.md#ipasis)
     - [NetAPI](pages/security.md#netapi)
     - [Scanify](pages/security.md#scanify)
