@@ -390,3 +390,13 @@
 - _Pros_: Check delivery results for each destination and use the same idempotency key when retrying a request.
 - _Limitations_: Each connected profile counts separately. Publishing to X with a live key draws from a prepaid balance even within the two-account tier.
 - _Exceeding the free tier_: Start a monthly plan in the dashboard to connect a third account. The first two accounts remain free.
+
+### [Feedvote](https://feedvote.app)
+
+Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
+
+#### Free tier
+
+- Permanent free tier with public feedback board, roadmap, changelog, and RSS.
+- Free Business plan for 500+ star open-source repos ([feedvote.app/open-source](https://feedvote.app/open-source)).
+
