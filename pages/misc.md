@@ -10,6 +10,7 @@
 - [Argonaut](#argonaut)
 - [Bitpont](#bitpont)
 - [Carbium Quote API](#carbium-quote-api)
+- [CryptoKeyhole](#cryptokeyhole)
 - [Equibles](#equibles)
 - [EU B2B Compliance API](#eu-b2b-compliance-api)
 - [ExchangeRate-API](#exchangerate-api)
@@ -114,6 +115,16 @@
 - _Pros_: A swap call returns an unsigned transaction for your own wallet to sign. There are SDKs for TypeScript, Python, Rust and Go, a CLI and an MCP server.
 - _Limitations_: Solana mainnet only. A free account has one key, needs the free Quote module added to it, and is for one person or one agent. Free keys on the same network share 20 requests per second. Solana RPC calls, such as sending the signed transaction, are not part of this free tier: they use a one-time credit grant, then a paid plan.
 - _Exceeding the free tier_: The API returns HTTP 429. Wait for the delay in `Retry-After`, or move to a paid quote plan.
+- _Credit card required_: No
+
+## CryptoKeyhole
+
+[Free API without a key](https://cryptokeyhole.com/data-access/#try) - [Plans and API calls](https://cryptokeyhole.com/data-access/#plans)
+
+- _Free tier_: Crypto data as JSON or CSV without a key or account, commercial use included: daily, weekly, monthly and yearly prices for Bitcoin, Ethereum and many other coins, on-chain series such as active addresses and hash rate with their full history, and Bitcoin blocks, transactions and fee estimates. 1,200 requests per minute per IP address
+- _Pros_: The on-chain data comes from full nodes the provider runs, each series names its source and method, and CORS is enabled, so a static site can call it directly. Same data through an MCP server
+- _Limitations_: No hourly or minute data, and many of the indicators need a paid plan. Bitcoin addresses can't be looked up and transactions can't be sent. The data is CC BY 4.0, so a credit with a link is required where it is shown. Pass `start` to get a whole history, because some series return only the last year without it
+- _Exceeding the free tier_: The API returns HTTP 429 until the minute is over; there are no overage charges. A chart above the free tier answers with the plan it needs instead of values
 - _Credit card required_: No
 
 ## Equibles
