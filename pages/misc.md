@@ -14,6 +14,7 @@
 - [EU B2B Compliance API](#eu-b2b-compliance-api)
 - [ExchangeRate-API](#exchangerate-api)
 - [Fair Value Calculator](#fair-value-calculator)
+- [Feedvote](#feedvote)
 - [FingerprintJS Pro](#fingerprintjs-pro)
 - [Free LLM API Hub](#free-llm-api-hub)
 - [FTL](#ftl)
@@ -153,6 +154,14 @@
 - _Limitations_: Valuations, not market data: no price quotes or price history. The data files are fixed lists, not a per-ticker REST API; single-stock lookups go through the MCP server
 - _Exceeding the free tier_: The MCP server answers with the status `free_daily_limit_reached` and no valuation until the counter resets at 00:00 UTC; a paid plan raises the limits. The data files have no daily quota, only a general rate limit
 - _Credit card required_: No
+
+## Feedvote
+
+[Pricing](https://feedvote.app/pricing) - [Live board](https://feedvote.feedvote.app)
+
+- _Free tier_: 1 public feedback board, roadmap, changelog, RSS feed, and 2-way Linear, Jira Cloud, and GitHub Issues sync. No time limit (includes the Powered by Feedvote badge).
+- _Open source_: Free Business plan for 500+ star OSI open-source repos ([feedvote.app/open-source](https://feedvote.app/open-source)).
+- _Exceeding the free tier_: Flat $49/month ($499/year) Business plan for unlimited boards, teammates, custom domains, and badge removal (starts with a 7-day Business trial, no credit card required).
 
 ## FingerprintJS Pro
 
@@ -390,13 +399,3 @@
 - _Pros_: Check delivery results for each destination and use the same idempotency key when retrying a request.
 - _Limitations_: Each connected profile counts separately. Publishing to X with a live key draws from a prepaid balance even within the two-account tier.
 - _Exceeding the free tier_: Start a monthly plan in the dashboard to connect a third account. The first two accounts remain free.
-
-### [Feedvote](https://feedvote.app)
-
-Customer feedback boards, public roadmaps, and changelogs with 2-way GitHub, Linear, and Jira sync.
-
-#### Free tier
-
-- Permanent free tier with public feedback board, roadmap, changelog, and RSS.
-- Free Business plan for 500+ star open-source repos ([feedvote.app/open-source](https://feedvote.app/open-source)).
-
