@@ -154,6 +154,16 @@
 - _Exceeding the free tier_: The MCP server answers with the status `free_daily_limit_reached` and no valuation until the counter resets at 00:00 UTC; a paid plan raises the limits. The data files have no daily quota, only a general rate limit
 - _Credit card required_: No
 
+## FileFeed
+
+[Pricing page](https://www.filefeed.io/pricing)
+
+- _Free tier_: 1 hosted SFTP login with its own private folder, 1 GB storage, 5 GB transfer/month, 1 pipeline that turns uploaded files into JSON. The REST API, the MCP server and the web file manager are included
+- _Pros_: an SFTP endpoint for a client's files with no server to run; a signed webhook when a file arrives; share links and upload links for people who have no SFTP program; the free plan is not a trial
+- _Limitations_: SFTP only (no FTP, FTPS or AS2); IP allow-lists are on paid plans; no dedicated IP address; a failed webhook call is not sent again; signup needs a company email address
+- _Exceeding the free tier_: nothing is cut off; an email asks to remove files or to move to a paid plan ($29/month for 5 logins)
+- _Credit card required_: No
+
 ## FingerprintJS Pro
 
 [Pricing page](https://fingerprintjs.com/pricing/)
