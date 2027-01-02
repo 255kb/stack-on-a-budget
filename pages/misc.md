@@ -10,6 +10,7 @@
 - [Argonaut](#argonaut)
 - [Bitpont](#bitpont)
 - [Carbium Quote API](#carbium-quote-api)
+- [CryptoKeyhole](#cryptokeyhole)
 - [Equibles](#equibles)
 - [EU B2B Compliance API](#eu-b2b-compliance-api)
 - [ExchangeRate-API](#exchangerate-api)
@@ -117,6 +118,16 @@
 - _Exceeding the free tier_: The API returns HTTP 429. Wait for the delay in `Retry-After`, or move to a paid quote plan.
 - _Credit card required_: No
 
+## CryptoKeyhole
+
+[Free API without a key](https://cryptokeyhole.com/data-access/#try) - [Plans and API calls](https://cryptokeyhole.com/data-access/#plans)
+
+- _Free tier_: Crypto data as JSON or CSV without a key or account, commercial use included: daily, weekly, monthly and yearly prices for Bitcoin, Ethereum and many other coins, on-chain series such as active addresses and hash rate with their full history, and Bitcoin blocks, transactions and fee estimates. 1,200 requests per minute per IP address
+- _Pros_: The on-chain data comes from full nodes the provider runs, each series names its source and method, and CORS is enabled, so a static site can call it directly. Same data through an MCP server
+- _Limitations_: No hourly or minute data, and many of the indicators need a paid plan. Bitcoin addresses can't be looked up and transactions can't be sent. The data is CC BY 4.0, so a credit with a link is required where it is shown. Pass `start` to get a whole history, because some series return only the last year without it
+- _Exceeding the free tier_: The API returns HTTP 429 until the minute is over; there are no overage charges. A chart above the free tier answers with the plan it needs instead of values
+- _Credit card required_: No
+
 ## Equibles
 
 [Pricing page](https://equibles.com/pricing)
@@ -162,6 +173,16 @@
 - _Free tier_: 1 public feedback board, roadmap, changelog, RSS feed, and 2-way Linear, Jira Cloud, and GitHub Issues sync. No time limit (includes the Powered by Feedvote badge).
 - _Open source_: Free Business plan for 500+ star OSI open-source repos ([feedvote.app/open-source](https://feedvote.app/open-source)).
 - _Exceeding the free tier_: Flat $49/month ($499/year) Business plan for unlimited boards, teammates, custom domains, and badge removal (starts with a 7-day Business trial, no credit card required).
+
+## FileFeed
+
+[Pricing page](https://www.filefeed.io/pricing)
+
+- _Free tier_: 1 hosted SFTP login with its own private folder, 1 GB storage, 5 GB transfer/month, 1 pipeline that turns uploaded files into JSON. The REST API, the MCP server and the web file manager are included
+- _Pros_: an SFTP endpoint for a client's files with no server to run; a signed webhook when a file arrives; share links and upload links for people who have no SFTP program; the free plan is not a trial
+- _Limitations_: SFTP only (no FTP, FTPS or AS2); IP allow-lists are on paid plans; no dedicated IP address; a failed webhook call is not sent again; signup needs a company email address
+- _Exceeding the free tier_: nothing is cut off; an email asks to remove files or to move to a paid plan ($29/month for 5 logins)
+- _Credit card required_: No
 
 ## FingerprintJS Pro
 
