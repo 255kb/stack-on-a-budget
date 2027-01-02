@@ -245,3 +245,13 @@
 * *Free tier*: Unlimited websites, Automatic HTTPS, Deployment with git, Analytics for 1 project, [sponsorship](https://vercel.com/support/articles/can-vercel-sponsor-my-open-source-project) for open source projects
 * *Pros*: Various starter templates, DNS management, Edge CDN, first-class support for Next.js
 * *Limitations*: Free tier does not allow commercial usage
+
+## Zonu Builder
+
+[Product page](https://nic.zonu.org/)
+
+* *Free tier*: 3 hosted sites with unlimited pages, 20 core blocks, 4 themes, and 50 MB storage on `builtwith.zonu.org` or your own domain; also includes 3 free subdomains (4+ chars, 12-month renewal) on `zonu.org`, `lo.mk`, `0484848.xyz`, and `4242000.xyz` with PowerDNS, NS records, DDNS, REST API, and automated TLS
+* *Pros*: Custom domains included on the free tier, built-in DNS/DDNS and one-click DNS presets (GitHub Pages, Vercel, Netlify, Render), automated DNS-01 TLS certificates downloadable via API, no phone or KYC verification
+* *Limitations*: Visual static/block sites only (no server-side runtime); 12-month manual renewal on the free tier; optional custom-domain mail (`roxm.top`) and extra blocks/themes require the paid plan
+* *Exceeding the free tier*: Creation of additional sites or domains is blocked with an error until upgraded to Premium ($3/month or $18/year for 10 domains, 50 sites, 42 blocks, 14 themes, and 17 DNS record types)
+* *Credit card required*: No
